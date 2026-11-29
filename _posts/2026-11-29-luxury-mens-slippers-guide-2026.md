@@ -12,6 +12,20 @@ image_credit: "José Martin Segura Benites"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/mocasin-ocre-27256415/"
+audio: /assets/audio/luxury-mens-slippers-guide-2026.mp3
+audio_voice: Andrew
+audio_duration: "22:45"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 127, title: "What is an Albert slipper, and why do…"}
+  - {t: 299, title: "Which luxury slipper brands are worth…"}
+  - {t: 450, title: "Velvet, shearling, suede or calfskin"}
+  - {t: 604, title: "Leather sole or rubber sole"}
+  - {t: 736, title: "How should luxury slippers fit, and how…"}
+  - {t: 869, title: "How do you wear velvet slippers, from…"}
+  - {t: 1020, title: "How do you care for velvet, suede and…"}
+  - {t: 1112, title: "Why are luxury slippers one of the best…"}
+  - {t: 1271, title: "Frequently asked questions"}
 ---
 
 **The best luxury men's slippers come in three families: the velvet Albert slipper for evenings and hosting, the shearling-lined suede slipper for pure winter warmth, and the leather house moccasin or house loafer for everyday wear on wooden floors.** Choose a leather sole if you live on carpet and hardwood, a thin rubber sole if you step onto the terrace or the driveway, buy shearling a little snug because it beds down, and treat velvet like the dinner jacket it was designed to accompany. That is the short answer. This guide explains the rest with the sources that matter: the English makers who still build Albert slippers by hand, the tailors who wear them with black tie, and the men on Reddit who wear their house slippers until the soles give out.
