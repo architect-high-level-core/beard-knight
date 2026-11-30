@@ -1,5 +1,5 @@
 /* Pre-generated read-aloud audio (assets/audio/*.mp3).
-   - [data-ap]       full player under a post title (play/pause, seek bar, time)
+   - [data-ap]       full player under a post title (play/pause, back 10s, seek bar, time)
    - [data-ap-mini]  small "Listen" button on the homepage tiles (plays in place); while it plays,
                      a compact bar is fixed at the bottom of the screen (title, seek bar with chapter
                      ticks, chapter list). It disappears on pause/stop and returns on play.
@@ -35,6 +35,7 @@
   var full = document.querySelectorAll("[data-ap]");
   for (var i = 0; i < full.length; i++) (function (box) {
     var audio = box.querySelector("audio"), btn = box.querySelector(".ap-btn"),
+        back = box.querySelector(".ap-back"),
         seek = box.querySelector(".ap-seek"), cur = box.querySelector("[data-ap-cur]"),
         durEl = box.querySelector("[data-ap-dur]");
     var known = parse(box.getAttribute("data-dur")), pending = null, dragging = false;
@@ -121,6 +122,10 @@
     btn.addEventListener("click", function () {
       if (audio.paused || audio.ended) { media(box.getAttribute("data-title"), audio); var pr = audio.play(); if (pr && pr.catch) pr.catch(function () { setState(); }); }
       else audio.pause();
+    });
+    if (back) back.addEventListener("click", function () {
+      var t = pending !== null ? pending : (audio.currentTime || 0);
+      seekTo(Math.max(0, t - 10));
     });
     seek.addEventListener("input", function () {
       dragging = true;
