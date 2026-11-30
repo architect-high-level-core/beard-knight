@@ -1,7 +1,7 @@
 /* Pre-generated read-aloud audio (assets/audio/*.mp3).
    - [data-ap]       full player under a post title (play/pause, back 10s, seek bar, time)
    - [data-ap-mini]  small "Listen" button on the homepage tiles (plays in place); while it plays,
-                     a compact bar is fixed at the bottom of the screen (title, seek bar with chapter
+                     a compact bar is fixed at the bottom of the screen (play/pause, back 10s, title, seek bar with chapter
                      ticks, chapter list). It disappears on pause/stop and returns on play.
    Only one audio plays at a time. No external services. */
 (function () {
@@ -221,13 +221,16 @@
       var pb = el("button", "ap-btn hb-pause"); pb.type = "button"; pb.setAttribute("aria-label", "Pause audio");
       pb.appendChild(svgIcon("i-pause", "M2.5 1.5h2.5v9H2.5zM7 1.5h2.5v9H7z"));
       pb.addEventListener("click", function () { shared.pause(); });
+      var back = el("button", "ap-back"); back.type = "button"; back.setAttribute("aria-label", "Back 10 seconds"); back.textContent = "−10";
+      back.addEventListener("click", function () { bSeek(Math.max(0, (shared.currentTime || 0) - 10)); });
       var info = el("div", "hb-info"); bEls.title = el("div", "hb-title"); bEls.now = el("div", "hb-now"); info.appendChild(bEls.title); info.appendChild(bEls.now);
       var cb = el("button", "hb-chbtn"); cb.type = "button"; cb.setAttribute("aria-expanded", "false"); bEls.chbtn = cb;
       cb.addEventListener("click", function () {
         var open = panel.hidden; panel.hidden = !open; cb.setAttribute("aria-expanded", open ? "true" : "false");
         if (open) { var cur = panel.querySelector('[aria-current="true"]'); if (cur && cur.scrollIntoView) cur.scrollIntoView({ block: "nearest" }); }
       });
-      main.appendChild(pb); main.appendChild(info); main.appendChild(cb);
+      var ctrls = el("div", "hb-ctrls"); ctrls.appendChild(pb); ctrls.appendChild(back);
+      main.appendChild(ctrls); main.appendChild(info); main.appendChild(cb);
       var row = el("div", "hb-row");
       bEls.cur = el("span", "ap-time", "0:00"); bEls.dur = el("span", "ap-time", "0:00");
       var tr = el("span", "ap-track"); bEls.track = tr;
