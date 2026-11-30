@@ -12,6 +12,19 @@ image_credit: "Marius Dubost"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/majestic-snow-capped-mountains-at-sunrise-33430952/"
+audio: /assets/audio/luxury-mens-ski-apres-ski-style-guide-2026.mp3
+audio_voice: Guy
+audio_duration: "23:21"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 160, title: "What should a man wear skiing?"}
+  - {t: 342, title: "Gore-Tex shell or insulated ski jacket"}
+  - {t: 525, title: "Which luxury ski brands are actually…"}
+  - {t: 730, title: "What are the best ski goggles for 2026?"}
+  - {t: 887, title: "How do you protect your skin, lips and…"}
+  - {t: 1014, title: "What is the après-ski dress code in…"}
+  - {t: 1200, title: "Product picks"}
+  - {t: 1274, title: "Frequently asked questions"}
 ---
 
 **Luxury men's ski style for winter 2026/27 comes down to three decisions: a proper layering system (merino base, warm mid-layer, protective outer layer), the right outer jacket for your conditions (a Gore-Tex shell for wet snow and variable days, a down-insulated jacket for deep cold), and a quick, deliberate change for après-ski into knitwear, a shearling or down vest, dark trousers and warm boots with real grip.** Add goggles with genuinely good optics, a helmet with modern impact protection and serious sun protection for the altitude, and you are dressed for Aspen, Vail, Deer Valley or Jackson Hole without looking like you raided a rental shop.
