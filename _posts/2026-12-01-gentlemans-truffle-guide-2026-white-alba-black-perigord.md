@@ -12,6 +12,20 @@ image_credit: "minchephoto photography"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/pasta-and-meat-7491886/"
+audio: /assets/audio/gentlemans-truffle-guide-2026-white-alba-black-perigord.mp3
+audio_voice: Guy
+audio_duration: "24:16"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 144, title: "Why are truffles so expensive in 2026?"}
+  - {t: 343, title: "What is the difference between white…"}
+  - {t: 521, title: "Is truffle oil made from real truffles?"}
+  - {t: 647, title: "How do you store fresh truffles?"}
+  - {t: 801, title: "How do you shave and serve truffles…"}
+  - {t: 927, title: "Which wine goes best with truffles?"}
+  - {t: 1085, title: "Where can you buy fresh truffles in the…"}
+  - {t: 1175, title: "Product picks"}
+  - {t: 1351, title: "FAQ: truffles for gentlemen"}
 ---
 
 Few ingredients carry the quiet authority of a fresh truffle. A whole white truffle from Piedmont, shaved tableside over buttered tajarin, is the culinary equivalent of a bespoke overcoat or a vintage Barolo: rare, seasonal, impossible to fake for anyone who knows the real thing. December is the peak of that season. The International White Truffle Fair of Alba runs until 6 December 2026, the Piedmont hunting season continues until 31 January, and the black winter truffle of Périgord is just arriving on the market.
