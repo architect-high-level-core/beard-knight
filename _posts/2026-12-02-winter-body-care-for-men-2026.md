@@ -12,6 +12,20 @@ image_credit: "Siarhei Nester"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/portrait-of-a-man-wearing-a-faux-fur-hood-in-winter-landscape-18876831/"
+audio: /assets/audio/winter-body-care-for-men-2026.mp3
+audio_voice: Guy
+audio_duration: "27:33"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 172, title: "Why does skin on the body get so dry in…"}
+  - {t: 293, title: "Body wash vs"}
+  - {t: 436, title: "How hot and how long should a man…"}
+  - {t: 558, title: "How do you get rid of keratosis pilaris…"}
+  - {t: 753, title: "When and how should you apply body…"}
+  - {t: 911, title: "How do you treat back acne and body…"}
+  - {t: 1148, title: "How should men layer fragrance with…"}
+  - {t: 1361, title: "Product picks"}
+  - {t: 1556, title: "FAQ: men's winter body care"}
 ---
 
 Most men who take grooming seriously have a winter plan for their face: a richer moisturizer, an SPF that does not quit in December, maybe a barrier serum. The rest of the body rarely gets the same attention. Yet the skin on the shins, forearms, back and shoulders lives through the same cold wind, dry office air and long hot showers – and it has far fewer oil glands than the face to defend itself. The result is familiar: tight skin after the shower, white flakes on dark trousers, rough bumps on the backs of the arms, an itch on the shins that wakes you at night.
