@@ -12,6 +12,19 @@ image_credit: "Geert Rozendom"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/whisky-barrels-stacked-at-a-scottish-distillery-34635801/"
+audio: /assets/audio/scotch-whisky-cask-investment-guide-2026.mp3
+audio_voice: Andrew
+audio_duration: "25:35"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 179, title: "What exactly are you buying when you…"}
+  - {t: 270, title: "How does bonded storage work, and why…"}
+  - {t: 507, title: "How do cask type, distillery and age…"}
+  - {t: 634, title: "What does owning a cask cost, and what…"}
+  - {t: 870, title: "How do you exit a cask"}
+  - {t: 1069, title: "What are the risks and scams, and how…"}
+  - {t: 1268, title: "Which bottles show you what cask styles…"}
+  - {t: 1394, title: "Frequently Asked Questions"}
 ---
 
 **A Scotch whisky cask is a physical asset held in an HMRC-approved bonded warehouse in Scotland, and it is a speculative, unregulated one.** While the cask stays in bond, no UK excise duty is due on the spirit and sales inside the warehousing regime are disregarded for VAT; duty and VAT arrive only when the whisky is released for consumption. Against that, the Scotch Whisky Association (SWA) states plainly that there is "no regulated market" for casks, no published price list and no established way to sell, and that the only certainty about owning one is that it will lose roughly 2% of its contents to evaporation each year. This guide is written for the international buyer, with the United States in mind: how bonded storage works, what ownership paperwork should exist, how cask type drives value, what fees and returns sources report, how to exit, and how to spot the schemes behind more than £50 million in reported losses.
