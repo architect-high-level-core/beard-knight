@@ -12,6 +12,19 @@ image_credit: "Mathias Reding"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/arranged-leather-shoes-on-wooden-surface-11911858/"
+audio: /assets/audio/bespoke-leather-shoes-where-to-buy-guide-2026.mp3
+audio_voice: Guy
+audio_duration: "25:23"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 192, title: "What Is the Difference Between Bespoke…"}
+  - {t: 371, title: "How Does a Bespoke Shoe Get Made…"}
+  - {t: 508, title: "How Much Do Bespoke Leather Shoes Cost…"}
+  - {t: 656, title: "Which London Houses Bring Bespoke Shoe…"}
+  - {t: 896, title: "Where Else Can an American Commission…"}
+  - {t: 1095, title: "Is Made-to-Order the Smarter First Step?"}
+  - {t: 1229, title: "Which Handmade Shoe Services Are Worth…"}
+  - {t: 1354, title: "Frequently Asked Questions"}
 ---
 
 Bespoke leather shoes are shoes built on a wooden last carved for your feet alone, from a pattern cut for that last, with at least one trial pair fitted before the final leather is touched. Everything else sold as "custom" sits somewhere below that line. For a man who already owns a good suit, a good watch and a pair or two of fine ready-to-wear oxfords, bespoke shoemaking is the last great craft purchase: slow, personal and priced accordingly.
