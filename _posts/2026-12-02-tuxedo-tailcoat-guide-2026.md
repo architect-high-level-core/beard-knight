@@ -12,6 +12,19 @@ image_credit: "Conna Phoenix Lee"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/a-good-looking-man-in-black-suit-9606382/"
+audio: /assets/audio/tuxedo-tailcoat-guide-2026.mp3
+audio_voice: Ryan
+audio_duration: "24:51"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 160, title: "What Is the Difference Between a Tuxedo…"}
+  - {t: 322, title: "When Should You Wear a Tuxedo (Black…"}
+  - {t: 475, title: "When Is White Tie (Tails) Required?"}
+  - {t: 662, title: "What Makes a Correct Tuxedo for Black…"}
+  - {t: 851, title: "What Makes a Correct Tailcoat for White…"}
+  - {t: 1036, title: "Which Accessories Complete Black Tie…"}
+  - {t: 1125, title: "Which Premium Makers and Pieces Are…"}
+  - {t: 1344, title: "Frequently Asked Questions About…"}
 ---
 
 A tuxedo, also called a dinner jacket, is the garment of black tie: a black or midnight-blue jacket with silk facings, worn with a white shirt and a black bow tie. A tailcoat is the garment of white tie: a black coat cut away at the waist with two long tails behind, worn open over a white piqué waistcoat, a stiff white shirt and a white bow tie. White tie sits one full step above black tie, and the invitation decides which of the two you wear. This guide explains when to wear each, which occasions call for them in 2026, the exact details that separate a correct outfit from a costume, and the premium makers and pieces worth considering, with prices only as they appear on the product pages.
