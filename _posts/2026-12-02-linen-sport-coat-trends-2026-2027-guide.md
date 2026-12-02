@@ -12,6 +12,20 @@ image_credit: "Mâide Arslan"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/stylish-man-in-beige-clothing-outdoor-portrait-33666802/"
+audio: /assets/audio/linen-sport-coat-trends-2026-2027-guide.mp3
+audio_voice: Andrew
+audio_duration: "23:35"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 149, title: "What Is a Linen Sport Coat, and Why Is…"}
+  - {t: 283, title: "What Makes a Jacket Neapolitan, and…"}
+  - {t: 457, title: "Pure Linen or a Linen Blend"}
+  - {t: 628, title: "Which Colours Lead for Spring/Summer…"}
+  - {t: 732, title: "How Do You Wear a Linen Sport Coat, and…"}
+  - {t: 895, title: "How Do You Care for a Linen Jacket?"}
+  - {t: 1020, title: "What Does Spring/Summer 2027 Mean for…"}
+  - {t: 1105, title: "Which Linen Sport Coats Are Worth…"}
+  - {t: 1269, title: "Frequently Asked Questions"}
 ---
 
 A linen sport coat is an unlined or lightly lined odd jacket cut from linen or a linen blend, built to be worn without a matching trouser, and designed for heat rather than for the boardroom. After several years of heavy padding and structured shoulders, it is the jacket the spring/summer 2027 collections in Milan put back at the centre of menswear: soft, weightless, and quietly expensive. This guide explains what separates a good linen jacket from a rumpled one, what Neapolitan makers actually do differently, when to choose pure linen and when to choose a blend, which colours lead for spring/summer 2027, how to wear and care for the jacket, and three linen sport coats worth considering, with prices exactly as they appear on the product pages. If you want the year-round navy foundation first, read our [navy blazer and sport coat guide](/2026/11/25/mens-navy-blazer-sport-coat-guide-2026/); this article is about the lighter, looser jacket that comes after it.
