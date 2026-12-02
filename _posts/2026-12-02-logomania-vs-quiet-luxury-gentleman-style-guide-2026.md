@@ -12,6 +12,19 @@ image_credit: "Jasper 李"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/business-man-fixing-shirt-cuff-24424109/"
+audio: /assets/audio/logomania-vs-quiet-luxury-gentleman-style-guide-2026.mp3
+audio_voice: Andrew
+audio_duration: "23:18"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 175, title: "Is quiet luxury really over, and are…"}
+  - {t: 382, title: "Why does a head-to-toe logo look read…"}
+  - {t: 496, title: "Can a man wear pyjamas in public, and…"}
+  - {t: 679, title: "How do you wear a logo with decorum?"}
+  - {t: 840, title: "What does a gentleman wear instead?"}
+  - {t: 948, title: "Which premium pieces are worth buying?"}
+  - {t: 1147, title: "Where does a gentleman draw the line?"}
+  - {t: 1222, title: "FAQ: logomania, quiet luxury and men's…"}
 ---
 
 There is a particular kind of man who walks into a good restaurant at noon wearing a monogram-print knit, matching monogram-print trousers cut like pyjama bottoms and the confidence of someone who has never been told no. He is not breaking a law. He is breaking, very loudly, a far older rule: that good clothes should make you look well, not make the label look important.
