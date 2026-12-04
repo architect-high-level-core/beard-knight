@@ -12,7 +12,7 @@ USAGE (run from anywhere; paths are resolved relative to the repo):
 
     # options
     --force          regenerate even if the post already has `audio:` and the MP3 exists
-    --voice Guy      force a voice (Guy | Andrew | Ryan); default: random, seeded by slug
+    --voice Guy      force a voice (Guy | Andrew | Ryan); default: Andrew
     --text-only      only print the extracted spoken text (no TTS, no file changes)
     --edge-tts PATH  edge-tts binary (default: /workspace/.venv-tts/bin/edge-tts or $EDGE_TTS)
     --chapters       (use for every English post) synthesize section by section (one part per H2 heading, H3 if the post has
@@ -27,8 +27,8 @@ WHAT IT DOES for each post file:
   1. Extracts the spoken text: the title, then the article body as plain prose
      (markdown, HTML, Liquid, URLs, images, image credits, "Sources" /
      "Original article(s)" link lists and footnotes are stripped).
-  2. Picks one of three voices: en-US-GuyNeural, en-US-AndrewNeural, en-GB-RyanNeural
-     (reproducible random choice seeded by the slug).
+  2. Uses en-US-AndrewNeural unless --voice is given. Guy and Ryan remain available via --voice;
+     Conrad and Killian stay opt-in only, for German-language posts.
   3. Runs edge-tts (pitch -5Hz, rate -10% = speed 0.9) in ~6000-char paragraph chunks, retrying each
      chunk up to 3 times on errors (then paragraph by paragraph as a fallback), joins them losslessly with ffmpeg, and writes
      assets/audio/<slug>.mp3 as mono ~48 kbps (24 kHz). Re-encodes with ffmpeg only if
@@ -380,7 +380,7 @@ def tts_chapters(sections, voice, out):
 def pick_voice(slug, forced=None):
     if forced:
         return forced
-    return random.Random("beard-knight:" + slug).choice(sorted(VOICES))
+    return "Andrew"
 
 
 def process(path, force=False, voice=None, text_only=False, chapters=False):
