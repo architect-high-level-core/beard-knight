@@ -12,6 +12,20 @@ image_credit: "Lisa Fotios"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/chocolate-beside-raspberry-918328/"
+audio: /assets/audio/luxury-chocolate-guide-for-gentlemen-2026.mp3
+audio_voice: Andrew
+audio_duration: "26:14"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 188, title: "What makes a chocolate \"luxury\" in 2026?"}
+  - {t: 340, title: "Which American chocolates won the 2026…"}
+  - {t: 491, title: "Why is fine chocolate so expensive, and…"}
+  - {t: 651, title: "Is dark chocolate good for men's health?"}
+  - {t: 792, title: "Is there lead and cadmium in dark…"}
+  - {t: 937, title: "What are the best luxury chocolate…"}
+  - {t: 1051, title: "How do you pair chocolate with whisky…"}
+  - {t: 1188, title: "How should a gentleman taste and store…"}
+  - {t: 1335, title: "Product picks"}
 ---
 
 December is the month when even the most disciplined man reaches for a square of chocolate – after dinner with a dram of single malt, in a gift box for a host, or as a quiet ritual with the evening espresso. Yet the gap between a supermarket bar and a truly great chocolate is as wide as the gap between a blended grain whisky and a 21-year-old sherry-cask single malt. Luxury chocolate in 2026 is about origin, fermentation, roasting and restraint, not gold foil and marketing.
