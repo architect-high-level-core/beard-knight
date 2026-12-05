@@ -12,6 +12,20 @@ image_credit: "Pavel Danilyuk"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/close-up-photo-of-champagne-bottles-and-wine-glasses-6405650/"
+audio: /assets/audio/holiday-party-etiquette-for-gentlemen-2026.mp3
+audio_voice: Andrew
+audio_duration: "22:57"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 190, title: "How early should you RSVP and when…"}
+  - {t: 360, title: "What is the right host gift for a…"}
+  - {t: 545, title: "Should you bring a dish or insist your…"}
+  - {t: 662, title: "How do you give a holiday toast like a…"}
+  - {t: 788, title: "How should a gentleman behave at the…"}
+  - {t: 924, title: "How do you drink with grace at holiday…"}
+  - {t: 1058, title: "When and how should you send a…"}
+  - {t: 1189, title: "Product picks"}
+  - {t: 1283, title: "FAQ: holiday party etiquette for…"}
 ---
 
 December fills the calendar fast. There is the partner's dinner on Friday, the client cocktail evening on Tuesday, the neighbor's open house, the company holiday party at a hotel ballroom, and at least one candlelit table where the host has been cooking since noon. Every one of those invitations is a small test. Not of your wallet, and not of your tailoring alone, but of how you behave as a guest.
