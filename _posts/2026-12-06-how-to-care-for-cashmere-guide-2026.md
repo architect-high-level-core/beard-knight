@@ -12,6 +12,20 @@ image_credit: "Engin Akyurt"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/close-up-of-a-wool-pattern-14840511/"
+audio: /assets/audio/how-to-care-for-cashmere-guide-2026.mp3
+audio_voice: Andrew
+audio_duration: "21:50"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 141, title: "What is cashmere, and why does it need…"}
+  - {t: 253, title: "How often should you wash a cashmere…"}
+  - {t: 377, title: "How do you hand-wash cashmere the right…"}
+  - {t: 537, title: "How do you dry cashmere without…"}
+  - {t: 654, title: "How do you remove pilling from cashmere?"}
+  - {t: 788, title: "How should you store cashmere to…"}
+  - {t: 924, title: "How do you remove wrinkles and stains…"}
+  - {t: 1022, title: "The essential cashmere care kit"}
+  - {t: 1207, title: "Frequently asked questions about…"}
 ---
 
 A fine cashmere sweater is one of the few garments a man can buy once and wear for decades. A Scottish crewneck from Johnstons of Elgin, a cable-knit from Loro Piana or a charcoal turtleneck from Brunello Cucinelli is built from fibers that are finer than most human hair, spun and knitted with a level of craft that makes the price easy to justify. What decides whether that sweater lasts three winters or thirty is not the label. It is the care.
