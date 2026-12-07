@@ -12,6 +12,20 @@ image_credit: "Diego Gonzalez"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/back-view-of-a-man-wearing-a-beanie-looking-at-snowy-mountains-14546394/"
+audio: /assets/audio/men-winter-hair-care-guide-2026.mp3
+audio_voice: Andrew
+audio_duration: "23:17"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 170, title: "Why does winter damage men's hair?"}
+  - {t: 307, title: "How often should men wash their hair in…"}
+  - {t: 460, title: "Should men use conditioner, hair oil or…"}
+  - {t: 644, title: "How do you stop static hair in winter?"}
+  - {t: 804, title: "How do you prevent hat hair when…"}
+  - {t: 965, title: "Which hair styling products survive a…"}
+  - {t: 1093, title: "How often should you see a barber in…"}
+  - {t: 1203, title: "Product picks"}
+  - {t: 1298, title: "Frequently asked questions about men's…"}
 ---
 
 Winter is the season that separates a good haircut from a well-kept head of hair. The cut is the same one your barber gave you in October, but by mid-December it is fighting a war on four fronts: freezing, bone-dry air outside, even drier central heating inside, a wool beanie pressing it flat for hours, and the scalding showers every man secretly enjoys when it is −5 °C outside. The result is familiar: flattened crowns, a ridge where the hat band sat, strands that crackle with static, and ends that feel more like straw than hair.
