@@ -12,6 +12,20 @@ image_credit: "Pavel Danilyuk"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/snow-wood-nature-man-6667151/"
+audio: /assets/audio/beard-dandruff-guide-2026.mp3
+audio_voice: Andrew
+audio_duration: "27:40"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 186, title: "What is beard dandruff (beardruff)?"}
+  - {t: 384, title: "Why does beard dandruff get worse in…"}
+  - {t: 547, title: "How should you wash a beard with…"}
+  - {t: 721, title: "Ketoconazole, zinc pyrithione or…"}
+  - {t: 923, title: "Do beard brushing, exfoliation and…"}
+  - {t: 1142, title: "When should you see a dermatologist for…"}
+  - {t: 1291, title: "A winter beard dandruff routine for men…"}
+  - {t: 1409, title: "Product picks"}
+  - {t: 1538, title: "Frequently asked questions about beard…"}
 ---
 
 A beautiful beard says something about the man who wears it: patience, attention to detail, a certain refusal to cut corners. Which is exactly why the first white flakes on a navy cashmere sweater in December feel so personal. **Beard dandruff**, known on every grooming forum as "beardruff", is one of the most common complaints among bearded men in winter, and one of the most misunderstood. Some men respond by washing more aggressively, some by piling on heavy oils, and some, in frustration, by shaving the whole thing off.
