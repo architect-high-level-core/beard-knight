@@ -12,6 +12,20 @@ image_credit: "Masood Aslami"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/elegant-men-s-cufflinks-on-white-dress-shirt-28450645/"
+audio: /assets/audio/cufflinks-tie-bars-and-shirt-studs-guide-2026.mp3
+audio_voice: Andrew
+audio_duration: "21:00"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 128, title: "Which Shirts Take Cufflinks, and How Do…"}
+  - {t: 243, title: "What Should You Wear to the Office and…"}
+  - {t: 342, title: "What Do You Wear With Black Tie and…"}
+  - {t: 473, title: "What Should You Wear During the Holiday…"}
+  - {t: 576, title: "Which Materials and Fastenings Are…"}
+  - {t: 782, title: "Do Tie Bars and Tie Clips Still Belong…"}
+  - {t: 887, title: "How Do You Match Cufflinks With a Watch…"}
+  - {t: 984, title: "Which Jewellers and Pieces Are Worth…"}
+  - {t: 1152, title: "Frequently Asked Questions About…"}
 ---
 
 A cufflink closes a French cuff, a shirt stud closes the front of an evening shirt, and a tie bar holds a necktie flat against the shirt. They are small, they are the only jewellery most gentlemen wear with a suit, and they come with more rules than almost any other part of the wardrobe. This guide explains what to wear when, from the office to black tie, white tie and the holiday season, which materials and fastenings are worth paying for, how to match them with your watch and rings, and which jewellers are worth knowing in 2026.
