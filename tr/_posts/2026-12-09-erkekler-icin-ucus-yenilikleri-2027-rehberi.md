@@ -49,6 +49,28 @@ Gümrüksüz mağaza alışverişinde SHGM'nin şartları net: ürünler mağaza
 
 Yurt dışında tablo daha karışık. Birleşik Krallık hükümeti kuralın havalimanına göre değiştiğini söylüyor; Heathrow, Gatwick, Edinburgh, Birmingham ve Bristol gibi on havalimanı Kasım 2026 itibarıyla 2 litreye izin veriyor, Manchester, Stansted ve Luton gibi diğerleri 100 ml'de kalıyor. Euronews'in Ocak 2026 haberine göre Münih, Frankfurt ve Berlin'in bir kısmı, bazı İtalyan havalimanları ve Dublin 2 litreye geçmişken Paris, Madrid, Atina ve Lizbon 100 ml'de duruyor. Bu liste sık değişiyor, o yüzden her havalimanının resmî sayfasına bakın. Asıl tuzak şu: Londra'da şişeyi çantanızda tutabilirsiniz, ama İstanbul'a dönerken geçeceğiniz her güvenlik noktasında veya aktarma yapacağınız havalimanında 100 ml kuralı sizi bekliyor olabilir.
 
+### Türkiye'nin beş büyük havalimanında sıvı kuralı: İstanbul, Sabiha Gökçen, Esenboğa, İzmir ve Dalaman
+
+**Kısa cevap: beşinde de el bagajında sıvı, jel ve aerosoller her biri en fazla 100 ml'lik kaplarda, yolcu başına tek bir 1 litrelik şeffaf poşette taşınabiliyor.** SHGM ve DHMİ, kuralın Türkiye'deki iç hat, dış hat ve transfer uçuşlarının tamamı için geçerli olduğunu yazıyor. Baktığımız havalimanı ve kurum sayfalarının hiçbirinde CT tarayıcılarla 2 litreye izin verildiğine dair bir ifade görmedik.
+
+| Havalimanı | El bagajında sıvı kuralı | Kaynak |
+|---|---|---|
+| İstanbul Havalimanı (IST) | Her kap en fazla 100 ml, tek 1 litrelik şeffaf poşet; İGA'ya göre giden ve transfer yolcular da güvenlik kontrolünde taranıyor | [İGA transfer yolcu rehberi](https://www.istairport.com/ucuslar/havalimani-rehberleri/transfer-yolcu-rehberi/hizmetler/diger-hizmetler/guvenlik-bagaj-kisitlamalari) |
+| İstanbul Sabiha Gökçen (SAW) | Her kap en fazla 100 ml, 1 litrelik ağzı kilitli poşet; 100 ml'den büyük kaplar uçak altı bagaja verilmeli | [SAW El Bagajı – Sıvı Kısıtlama](https://www.sabihagokcen.aero/yolcu-ve-ziyaretciler/ucustan-once/el-bagaji-sivi-kisitlama) |
+| Ankara Esenboğa (ESB) | Her kap en fazla 100 ml, 1 litrelik poşet (ulusal kural). Havalimanının bir güvenlik sayfasının arama özetinde ayrıca "dış hatlarda toplam 500 ml" ifadesi geçiyor; sayfa doğrudan okunamadı, bu yüzden doğrulanmadı | [SHGM](https://web.shgm.gov.tr/tr/s/5219-sivi-kisitlamalari-uygulamasi), [DHMİ](https://dhmi.gov.tr/Sayfalar/SiviKisitlamalari.aspx) |
+| İzmir Adnan Menderes (ADB) | Her kap en fazla 100 ml (kap hacmi esas, içeriği değil), 1 litrelik 20 × 20 cm şeffaf kilitli poşet, yolcu başına bir poşet | [İzmir Havalimanı El Bagajı Düzenlemeleri](https://izmirairport.com/tr-TR/check-in-tr/page/el-bagaji-duzenlemeleri) (içerik arama özetinden) |
+| Dalaman (DLM) | Her kap en fazla 100 ml, şeffaf poşet yolcu başına en fazla 1 litre; 100 ml'yi aşan kaplar kısmen dolu olsa bile geçmiyor | [YDA Dalaman Terminal Prosedürleri](https://www.dalamanairport.aero/tr/yolcular/terminal-prosedurleri) |
+
+**Gümrüksüz alışveriş ve aktarma.** Dalaman'ın sayfası gümrüksüz sıvıların kabine alınabilmesi için üç şart sayıyor: ürünler fiş ya da faturasıyla birlikte özel mühürlü plastik poşette olmalı, mühür açılmamış olmalı ve alışveriş uçuş günü yapılmış olmalı. Sabiha Gökçen'in sayfası da gümrüksüz ya da uçakta alınan ürünlerin görevli tarafından faturasıyla özel poşete konduğunu ve poşetin güvenlik kontrolünde incelendiğini belirtiyor; başka bir havalimanında aktarma yapacaksanız son varışa kadar poşeti açmamanızı öneriyor. İGA'nın transfer yolcu rehberi, giden ve transfer yolcuların güvenlik kontrol noktasında tarandığını ve gümrüksüz ürün torbasının güvenlik kontrolünden geçene kadar açılmaması gerektiğini yazıyor. Dalaman ve Sabiha Gökçen sayfalarında aktarma yolcularına özel ayrı bir sıvı prosedürü göremedik; SHGM kuralın transfer uçuşlarını da kapsadığını söylüyor.
+
+**CT tarayıcılar.** Türkiye'deki havalimanlarında 2 litreye kadar sıvıya izin verildiğine dair resmî bir duyuru görmedik. Haberair'deki bir köşe yazısı, İstanbul Havalimanı gibi yeni terminallerde bazı noktalarda CT tarayıcı kullanılabildiğini, ancak resmî düzenleme değişmediği için 100 ml kuralının sürdüğünü belirtiyor; Ankara, İzmir ve Antalya için de açık bir bilgi paylaşılmadığını ekliyor. Pratik sonuç: Türkiye'den kalkarken ya da aktarma yaparken 100 ml kuralına göre paketleyin.
+
+Kaynak: [Sıvı Kısıtlamaları – DHMİ](https://dhmi.gov.tr/Sayfalar/SiviKisitlamalari.aspx)
+
+Kaynak: [Terminal Prosedürleri – YDA Dalaman Havalimanı](https://www.dalamanairport.aero/tr/yolcular/terminal-prosedurleri)
+
+Kaynak: [Havalimanlarında sıvı yasağı ne zaman kalkacak? – Haberair](https://www.haberair.com/yazar/havalImanlarinda-sivi-yasagi-ne-zaman-kalkacak/22)
+
 Kaynak: [Sıvı Kısıtlamaları Uygulaması – Sivil Havacılık Genel Müdürlüğü](https://web.shgm.gov.tr/tr/s/5219-sivi-kisitlamalari-uygulamasi)
 
 Kaynak: [Güvenlik & Bagaj Kısıtlamaları – İstanbul Havalimanı (İGA)](https://www.istairport.com/ucuslar/havalimani-rehberleri/giden-yolcu-rehberi/hizmetler/ucretsiz-hizmetler/guvenlik-bagaj-kisitlamalari)
@@ -213,7 +235,7 @@ Link: [Acqua di Parma Colonia EDC 100 ml – Beymen](https://www.beymen.com/tr/p
 
 ### İstanbul Havalimanı'nda el bagajında 100 ml'den büyük şişe taşıyabilir miyim?
 
-Hayır. SHGM ve İGA'ya göre el bagajında sıvı, jel ve aerosoller her biri en fazla 100 ml'lik kaplarda ve tek bir 1 litrelik şeffaf poşette olmalı. İlaçlar ve bebek maması için belgeye bağlı istisnalar var.
+Hayır. SHGM ve İGA'ya göre el bagajında sıvı, jel ve aerosoller her biri en fazla 100 ml'lik kaplarda ve tek bir 1 litrelik şeffaf poşette olmalı. İlaçlar ve bebek maması için belgeye bağlı istisnalar var. Bu ulusal kural Sabiha Gökçen, Esenboğa, İzmir ve Dalaman için de geçerli. Baktığımız kaynaklarda bu havalimanlarından birinde 2 litreye izin veren resmî bir gevşetme görmedik.
 
 ### EES için önceden başvuru yapmam gerekiyor mu?
 

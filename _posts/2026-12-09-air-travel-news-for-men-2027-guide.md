@@ -49,6 +49,24 @@ Outside the United the picture is patchier, and that is where the gentleman with
 
 Continental Europe is a mosaic. Euronews reported in January 2026 that Munich allows 2 litres on part of its lanes, Frankfurt only at some checkpoints, Berlin Brandenburg on 24 lanes, and that several Italian airports, Dublin, parts of Prague and a handful of Polish, Baltic and Danish airports have raised the limit, while Paris, Madrid, Athens and Lisbon stay at 100 ml. Because the lists change at short notice, treat them as a snapshot and check the official page of each airport on your itinerary, including the one you fly home from. A 2-litre allowance outbound can turn into a confiscated bottle on the way back.
 
+### What are the liquid rules at Turkish airports?
+
+**Carry-on liquids at Turkey's main airports follow the same national rule: containers of 100 ml or less, in one transparent 1-litre bag per passenger.** Turkey's civil aviation authority, SHGM, and the state airports authority, DHMİ, say the rule covers domestic, international and transfer flights. We found no official statement of a 2-litre relaxation at any of the five airports below. For a US traveler connecting in Istanbul, that means a bottle that passed security in London or Rome can still be stopped at a Turkish checkpoint.
+
+| Airport | Carry-on liquid rule | Source |
+|---|---|---|
+| Istanbul Airport (IST) | 100 ml per container, one 1-litre clear bag; departing and transfer passengers are screened | [İGA transfer passenger guide](https://www.istairport.com/ucuslar/havalimani-rehberleri/transfer-yolcu-rehberi/hizmetler/diger-hizmetler/guvenlik-bagaj-kisitlamalari) |
+| Istanbul Sabiha Gökçen (SAW) | 100 ml per container, one 1-litre sealed bag; larger containers belong in checked baggage | [SAW liquid restrictions](https://www.sabihagokcen.aero/passengers-and-visitors/before-flight/hand-baggage-liquid-restrictions) |
+| Ankara Esenboğa (ESB) | 100 ml per container, 1-litre bag (national rule); a search snippet of one airport page mentions a 500 ml total for international flights, which we could not verify | [SHGM](https://web.shgm.gov.tr/tr/s/5219-sivi-kisitlamalari-uygulamasi), [DHMİ](https://dhmi.gov.tr/Sayfalar/SiviKisitlamalari.aspx) |
+| İzmir Adnan Menderes (ADB) | 100 ml per container (the container's capacity counts, not its contents), one 20 × 20 cm clear bag | [İzmir airport hand luggage rules](https://izmirairport.com/tr-TR/check-in-tr/page/el-bagaji-duzenlemeleri) (search snippet) |
+| Dalaman (DLM) | 100 ml per container, clear bag of up to 1 litre; larger containers are refused even if partly full | [YDA Dalaman terminal procedures](https://dalamanairport.aero/en/passengers/terminal-procedures) |
+
+Two details matter for connections. Duty-free liquids bought past passport control can go in the cabin only if they are in a specially sealed bag with the receipt, the seal is intact and they were bought on the day of the flight, according to Dalaman's page; Sabiha Gökçen and İstanbul give the same advice and add that the bag must stay sealed until the final destination if you connect elsewhere. Neither Dalaman nor Sabiha Gökçen describes a separate liquid procedure for transfer passengers; SHGM simply says the rule applies to transfer flights.
+
+Original article: [Sıvı Kısıtlamaları – DHMİ](https://dhmi.gov.tr/Sayfalar/SiviKisitlamalari.aspx)
+
+Original article: [Terminal Procedures – YDA Dalaman Airport](https://dalamanairport.aero/en/passengers/terminal-procedures)
+
 Original article: [Liquids, Aerosols, and Gels Rule – TSA](https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule)
 
 Original article: [TSA installs new computed tomography screening technology at Juneau International Airport – TSA](https://www.tsa.gov/news/press/releases/2026/07/13/tsa-installs-new-computed-tomography-screening-technology-juneau)
@@ -235,7 +253,7 @@ Link: [Acqua di Parma Colonia Eau de Cologne](https://www.acquadiparma.com/en/us
 
 ### Can I bring more than 100 ml of liquid through US airport security in 2027?
 
-Not in standard liquids: TSA still limits liquids, aerosols, gels, creams and pastes to containers of 100 ml or less in one clear bag. Exceptions include medication and infant nourishment. Some airports abroad, such as Heathrow and Gatwick, allow up to 2 litres at CT-equipped lanes, but that does not apply at US checkpoints.
+Not in standard liquids: TSA still limits liquids, aerosols, gels, creams and pastes to containers of 100 ml or less in one clear bag. Exceptions include medication and infant nourishment. Some airports abroad, such as Heathrow and Gatwick, allow up to 2 litres at CT-equipped lanes, but that does not apply at US checkpoints. In Turkey, Istanbul Airport, Sabiha Gökçen, Esenboğa, İzmir and Dalaman all apply the 100 ml rule to carry-on liquids, and we found no official 2-litre relaxation there.
 
 ### Do I need to apply for ETIAS to visit Europe in 2027?
 
