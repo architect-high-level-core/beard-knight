@@ -12,6 +12,20 @@ image_credit: "Alexey Demidov"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/photo-of-a-brown-briefcase-10973347/"
+audio: /assets/audio/bespoke-leather-travel-bags-for-gentlemen-guide-2026.mp3
+audio_voice: Andrew
+audio_duration: "24:04"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 171, title: "What Is the Difference Between Bespoke…"}
+  - {t: 321, title: "Which London Houses Will Build You a…"}
+  - {t: 466, title: "Which American Makers Offer…"}
+  - {t: 619, title: "Can You Still Order a Trunk in Paris?"}
+  - {t: 829, title: "Which Japanese Ateliers Take Private…"}
+  - {t: 934, title: "Bridle, Saddle or Russia Calf"}
+  - {t: 1056, title: "How Do You Care for a Bespoke Leather…"}
+  - {t: 1180, title: "Premium Picks Worth Knowing"}
+  - {t: 1296, title: "Frequently Asked Questions"}
 ---
 
 A bespoke leather travel bag is a holdall, duffle, briefcase, garment bag or trunk designed around your brief, cut by hand and built after you order it. Almost everything else sold as "custom" is a smaller step: your initials on a ready-made piece, or your choice of leather, lining and hardware on a pattern that already exists. Both are worth owning. They are simply not the same thing, and the price, the wait and the questions you should ask change with each rung.
