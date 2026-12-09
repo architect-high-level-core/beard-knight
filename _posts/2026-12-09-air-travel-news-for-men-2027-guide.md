@@ -12,6 +12,20 @@ image_credit: "Maciej Kawalec"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/airplane-wing-over-golden-sunset-clouds-39131815/"
+audio: /assets/audio/air-travel-news-for-men-2027-guide.mp3
+audio_voice: Andrew
+audio_duration: "29:30"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 197, title: "Have the liquid rules changed with CT…"}
+  - {t: 556, title: "What do EES and ETIAS mean for…"}
+  - {t: 707, title: "What happens if you fly without REAL ID…"}
+  - {t: 836, title: "Have carry-on, personal-item and…"}
+  - {t: 1004, title: "What is new in premium cabins for 2027?"}
+  - {t: 1138, title: "How do you protect your body on a…"}
+  - {t: 1313, title: "How do you look after skin and beard on…"}
+  - {t: 1479, title: "Product picks"}
+  - {t: 1614, title: "Frequently asked questions about air…"}
 ---
 
 The traveling gentleman's checklist has changed more in the past twelve months than in the previous ten years. Security lanes now scan bags in three dimensions. Europe has stopped stamping passports and started recording faces and fingerprints. A driver's licence that was good enough for a domestic flight in 2024 can now cost US$45 and an extra half hour at the checkpoint. And on the long-haul routes that matter most to business travelers, the airlines are quietly rebuilding their top cabins.
