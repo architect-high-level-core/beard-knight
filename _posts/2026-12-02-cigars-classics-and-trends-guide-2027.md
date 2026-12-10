@@ -5,7 +5,7 @@ title: "The Gentleman's Cigar Guide 2027: All-Time Classics, New Releases, Humid
 date: 2026-12-02 11:35:00 +0100
 tags: [men]
 description: "Cuban and non-Cuban icons, the 2026 releases and trends, humidor storage at 65-72% RH and 21 °C, how to cut and light: the gentleman's cigar guide."
-keywords: "best cigars 2026, classic cigars, Cuban cigars guide, Cohiba Talismán, Cohiba Ambar, Montecristo No. 2, Partagás Serie D No. 4, Padrón 1964 Anniversary, Padrón 60th Anniversary Perfecto, Fuente Fuente OpusX, Cigar Aficionado Top 25 2025, new cigar releases 2026, cigar humidor, how to season a humidor, Boveda 69%, cigar humidity, how to cut a cigar, guillotine vs V-cut, how to light a cigar, cigar cutter, cigar torch lighter, Xikar Xi1, S.T. Dupont Maxijet, Elie Bleu humidor, Cuban cigars embargo, cigar health risks"
+keywords: "best cigars 2027, classic cigars, Cuban cigars guide, Cohiba Talismán, Cohiba Ambar, Montecristo No. 2, Partagás Serie D No. 4, Padrón 1964 Anniversary, Padrón 60th Anniversary Perfecto, Fuente Fuente OpusX, Cigar Aficionado Top 25 2025, new cigar releases 2026, cigar humidor, how to season a humidor, Boveda 69%, cigar humidity, how to cut a cigar, guillotine vs V-cut, how to light a cigar, cigar cutter, cigar torch lighter, Xikar Xi1, S.T. Dupont Maxijet, Elie Bleu humidor, Cuban cigars embargo, cigar health risks"
 image_alt: "A man in a dark suit holds a cigar beside a crystal whiskey decanter and glass on a polished mahogany table – the gentleman's cigar guide"
 image: /assets/img/2026-12-02-cigars-classics-and-trends-guide-2026.jpg
 image_credit: "cottonbro studio"
