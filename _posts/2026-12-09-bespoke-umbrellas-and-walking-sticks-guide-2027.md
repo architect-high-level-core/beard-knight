@@ -12,6 +12,8 @@ image_credit: "Priyanshi Garg"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/close-up-of-blue-umbrella-with-metal-spokes-35446011/"
+redirect_from:
+  - /2026/12/09/bespoke-umbrellas-and-walking-sticks-guide-2026/
 audio: /assets/audio/bespoke-umbrellas-and-walking-sticks-guide-2027.mp3
 audio_voice: Andrew
 audio_duration: "28:13"
@@ -20,14 +22,12 @@ audio_chapters:
   - {t: 179, title: "Why carry a bespoke umbrella in the…"}
   - {t: 304, title: "Which London makers are the classics?"}
   - {t: 582, title: "Which Italian makers should you know?"}
-  - {t: 752, title: "Solid stick or folding"}
+  - {t: 751, title: "Solid stick or folding"}
   - {t: 926, title: "Which handle should you choose"}
   - {t: 1080, title: "Where can you buy fine umbrellas in the…"}
   - {t: 1187, title: "What is the etiquette for carrying a…"}
   - {t: 1318, title: "How do you dry, care for and store an…"}
   - {t: 1532, title: "Frequently asked questions about…"}
-redirect_from:
-  - /2026/12/09/bespoke-umbrellas-and-walking-sticks-guide-2026/
 ---
 
 Most men own an umbrella the way they own a bus ticket: bought in a hurry, used for a week, abandoned in a taxi. A gentleman's umbrella is a different object altogether. It is a **long-lived, hand-finished accessory** with a shaft cut from one piece of wood, a handle steamed into shape, a canopy cut and stitched panel by panel, and a frame that a workshop will happily repair thirty years from now. Alongside it sits its older companion, the **walking stick**, which has been a mark of the well-dressed man for centuries and is quietly returning wherever quiet luxury is taken seriously.
