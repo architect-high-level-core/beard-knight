@@ -12,6 +12,8 @@ image_credit: "Szymon Shields"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/elegant-martini-with-olives-in-tokyo-bar-36189464/"
+redirect_from:
+  - /2026/12/09/classic-cocktails-guide-for-gentlemen-2026/
 audio: /assets/audio/classic-cocktails-guide-for-gentlemen-2027.mp3
 audio_voice: Andrew
 audio_duration: "27:03"
@@ -26,8 +28,6 @@ audio_chapters:
   - {t: 1116, title: "How do you make a Manhattan cocktail?"}
   - {t: 1256, title: "How should a gentleman host and drink…"}
   - {t: 1397, title: "Product picks"}
-redirect_from:
-  - /2026/12/09/classic-cocktails-guide-for-gentlemen-2026/
 ---
 
 **Classic cocktails** are the small rituals that separate a drink from an occasion. A gentleman who can stir a proper Martini, build a balanced Old Fashioned, pour a Manhattan into a chilled Nick & Nora glass and set down a ruby-red Negroni for a guest is not showing off. He is offering hospitality with precision, the same quality that makes a well-cut suit or a polished pair of oxfords feel effortless.
