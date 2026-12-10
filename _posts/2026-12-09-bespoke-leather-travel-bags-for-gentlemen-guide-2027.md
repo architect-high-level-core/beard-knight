@@ -1,7 +1,7 @@
 ---
 layout: post
 pair: bespoke-travel-bags
-title: "Bespoke and Made-to-Order Leather Travel Bags for Gentlemen 2026: Who Makes Them, How Ordering Works and How Long You Wait"
+title: "Bespoke and Made-to-Order Leather Travel Bags for Gentlemen 2027: Who Makes Them, How Ordering Works and How Long You Wait"
 date: 2026-12-09 10:20:00 +0100
 tags: [men]
 description: "Bespoke vs made-to-order leather travel bags: Swaine, Frank Clegg, Moore & Giles, Goyard, Hermès, Berluti and Tokyo ateliers, with leathers, lead times and care."
@@ -12,7 +12,7 @@ image_credit: "Alexey Demidov"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/photo-of-a-brown-briefcase-10973347/"
-audio: /assets/audio/bespoke-leather-travel-bags-for-gentlemen-guide-2026.mp3
+audio: /assets/audio/bespoke-leather-travel-bags-for-gentlemen-guide-2027.mp3
 audio_voice: Andrew
 audio_duration: "24:04"
 audio_chapters:
@@ -26,6 +26,8 @@ audio_chapters:
   - {t: 1056, title: "How Do You Care for a Bespoke Leather…"}
   - {t: 1180, title: "Premium Picks Worth Knowing"}
   - {t: 1296, title: "Frequently Asked Questions"}
+redirect_from:
+  - /2026/12/09/bespoke-leather-travel-bags-for-gentlemen-guide-2026/
 ---
 
 A bespoke leather travel bag is a holdall, duffle, briefcase, garment bag or trunk designed around your brief, cut by hand and built after you order it. Almost everything else sold as "custom" is a smaller step: your initials on a ready-made piece, or your choice of leather, lining and hardware on a pattern that already exists. Both are worth owning. They are simply not the same thing, and the price, the wait and the questions you should ask change with each rung.

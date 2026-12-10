@@ -1,18 +1,18 @@
 ---
 layout: post
 pair: cufflinks-studs
-title: "Cufflinks, Tie Bars and Shirt Studs for Gentlemen 2026: What to Wear When, Materials, Fastenings and the Jewellers Worth Knowing"
+title: "Cufflinks, Tie Bars and Shirt Studs for Gentlemen 2027: What to Wear When, Materials, Fastenings and the Jewellers Worth Knowing"
 date: 2026-12-09 10:30:00 +0100
 tags: [men]
-description: "Cufflinks, tie bars and shirt studs in 2026: what to wear for business, black tie, white tie and the holidays, which materials and fastenings to choose, and which jewellers to know."
-keywords: "cufflinks, how to wear cufflinks, French cuff shirt, double cuff, shirt studs, tuxedo studs, black tie cufflinks, white tie studs, tie bar, tie clip placement, tie bar width, mother-of-pearl cufflinks, onyx cufflinks, enamel cufflinks, sterling silver cufflinks, gold cufflinks, whale back cufflinks, bullet back cufflinks, chain link cufflinks, matching metals watch cufflinks, cufflinks and wedding ring, holiday party cufflinks, Christmas cufflinks gift, Deakin & Francis cufflinks, Tiffany cufflinks, Cartier Trinity cufflinks, Montblanc Meisterstück cufflinks, Asprey cufflinks, best cufflinks for men, luxury cufflinks 2026, men's accessories guide, dress studs and cufflinks set"
+description: "Cufflinks, tie bars and shirt studs in 2027: what to wear for business, black tie, white tie and the holidays, which materials and fastenings to choose, and which jewellers to know."
+keywords: "cufflinks, how to wear cufflinks, French cuff shirt, double cuff, shirt studs, tuxedo studs, black tie cufflinks, white tie studs, tie bar, tie clip placement, tie bar width, mother-of-pearl cufflinks, onyx cufflinks, enamel cufflinks, sterling silver cufflinks, gold cufflinks, whale back cufflinks, bullet back cufflinks, chain link cufflinks, matching metals watch cufflinks, cufflinks and wedding ring, holiday party cufflinks, Christmas cufflinks gift, Deakin & Francis cufflinks, Tiffany cufflinks, Cartier Trinity cufflinks, Montblanc Meisterstück cufflinks, Asprey cufflinks, best cufflinks for men, luxury cufflinks 2027, men's accessories guide, dress studs and cufflinks set"
 image_alt: "A white French cuff folded back and fastened with an oval black and silver cufflink, close up"
 image: /assets/img/2026-12-09-cufflinks-tie-bars-and-shirt-studs-guide-2026.jpg
 image_credit: "Masood Aslami"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/elegant-men-s-cufflinks-on-white-dress-shirt-28450645/"
-audio: /assets/audio/cufflinks-tie-bars-and-shirt-studs-guide-2026.mp3
+audio: /assets/audio/cufflinks-tie-bars-and-shirt-studs-guide-2027.mp3
 audio_voice: Andrew
 audio_duration: "21:00"
 audio_chapters:
@@ -26,9 +26,11 @@ audio_chapters:
   - {t: 887, title: "How Do You Match Cufflinks With a Watch…"}
   - {t: 984, title: "Which Jewellers and Pieces Are Worth…"}
   - {t: 1152, title: "Frequently Asked Questions About…"}
+redirect_from:
+  - /2026/12/09/cufflinks-tie-bars-and-shirt-studs-guide-2026/
 ---
 
-A cufflink closes a French cuff, a shirt stud closes the front of an evening shirt, and a tie bar holds a necktie flat against the shirt. They are small, they are the only jewellery most gentlemen wear with a suit, and they come with more rules than almost any other part of the wardrobe. This guide explains what to wear when, from the office to black tie, white tie and the holiday season, which materials and fastenings are worth paying for, how to match them with your watch and rings, and which jewellers are worth knowing in 2026.
+A cufflink closes a French cuff, a shirt stud closes the front of an evening shirt, and a tie bar holds a necktie flat against the shirt. They are small, they are the only jewellery most gentlemen wear with a suit, and they come with more rules than almost any other part of the wardrobe. This guide explains what to wear when, from the office to black tie, white tie and the holiday season, which materials and fastenings are worth paying for, how to match them with your watch and rings, and which jewellers are worth knowing in 2027.
 
 > **Key takeaways**
 > - Cufflinks only work on a cuff with holes on both sides: a French (double) cuff, a convertible cuff, or a single link cuff. A cuff with a sewn-on button cannot take a link.
@@ -37,7 +39,7 @@ A cufflink closes a French cuff, a shirt stud closes the front of an evening shi
 > - White tie takes a stiff shirt with single link cuffs and mother-of-pearl or pearl studs. A tuxedo and a tailcoat both use studs, never a tie bar, because a bow tie has nothing to clip.
 > - A tie bar clips to both the tie and the shirt placket, sits between the third and fourth buttons, and is about 70 to 80 percent as wide as the tie. Skip it with a waistcoat.
 > - Let your watch decide the metal: steel points to silver, a gold case points to gold. The wedding ring is the one accepted exception.
-> - In 2026 the benchmark makers range from a £500 Asprey enamel pair and a $400 Montblanc pair to a £635 Deakin & Francis dress set and a $5,650 Cartier Trinity pair in 18K gold.
+> - In 2027 the benchmark makers range from a £500 Asprey enamel pair and a $400 Montblanc pair to a £635 Deakin & Francis dress set and a $5,650 Cartier Trinity pair in 18K gold.
 
 ## Which Shirts Take Cufflinks, and How Do You Put Them On?
 
@@ -166,7 +168,7 @@ For a first serious pair, a whale back or bullet back in sterling silver is the 
 
 Original article: [Cufflinks: Styles, Materials and When to Wear Them – Caprice Bespoke](https://capricebespoke.com/blogs/mens-style-guides-italian-elegance/cufflinks-styles-materials-guide)
 
-## Do Tie Bars and Tie Clips Still Belong in 2026?
+## Do Tie Bars and Tie Clips Still Belong in 2027?
 
 Yes, when they have a job to do. CRAFTD London makes the point well: a tie clip only makes sense when there is a loose tie to hold down, and worn where they have a job, they look natural. Gentleman's Gazette sets out the rules, and GQ and Gentleman's Flair agree on the main points.
 
@@ -209,7 +211,7 @@ For watches that suit these rules, see our guide to [watch trends](/2026/10/31/m
 
 *Photo: Đặng Thanh Tú / Pexels, [Pexels License](https://www.pexels.com/license/)*
 
-## Which Jewellers and Pieces Are Worth Knowing in 2026?
+## Which Jewellers and Pieces Are Worth Knowing in 2027?
 
 The following pieces are real, current listings, with prices as shown on the product pages when this post was written. Prices change, so check the page before you buy.
 

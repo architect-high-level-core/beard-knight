@@ -1,7 +1,7 @@
 ---
 layout: post
 pair: bespoke-umbrellas
-title: "Bespoke Umbrellas and Walking Sticks for Gentlemen 2026: Swaine Adeney Brigg, Fox, James Smith, Maglia and Pasotti"
+title: "Bespoke Umbrellas and Walking Sticks for Gentlemen 2027: Swaine Adeney Brigg, Fox, James Smith, Maglia and Pasotti"
 date: 2026-12-09 10:40:00 +0100
 tags: [men]
 description: "A gentleman's guide to bespoke umbrellas and walking sticks: London classics, Italian makers, whangee and malacca handles, frames, US stockists, etiquette and care."
@@ -12,7 +12,7 @@ image_credit: "Priyanshi Garg"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/close-up-of-blue-umbrella-with-metal-spokes-35446011/"
-audio: /assets/audio/bespoke-umbrellas-and-walking-sticks-guide-2026.mp3
+audio: /assets/audio/bespoke-umbrellas-and-walking-sticks-guide-2027.mp3
 audio_voice: Andrew
 audio_duration: "28:13"
 audio_chapters:
@@ -26,6 +26,8 @@ audio_chapters:
   - {t: 1187, title: "What is the etiquette for carrying a…"}
   - {t: 1318, title: "How do you dry, care for and store an…"}
   - {t: 1532, title: "Frequently asked questions about…"}
+redirect_from:
+  - /2026/12/09/bespoke-umbrellas-and-walking-sticks-guide-2026/
 ---
 
 Most men own an umbrella the way they own a bus ticket: bought in a hurry, used for a week, abandoned in a taxi. A gentleman's umbrella is a different object altogether. It is a **long-lived, hand-finished accessory** with a shaft cut from one piece of wood, a handle steamed into shape, a canopy cut and stitched panel by panel, and a frame that a workshop will happily repair thirty years from now. Alongside it sits its older companion, the **walking stick**, which has been a mark of the well-dressed man for centuries and is quietly returning wherever quiet luxury is taken seriously.

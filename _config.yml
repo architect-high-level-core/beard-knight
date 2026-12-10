@@ -26,6 +26,7 @@ webmaster_verifications:
 plugins:
   - jekyll-sitemap
   - jekyll-feed
+  - jekyll-redirect-from
 
 feed:
   path: /feed.xml

@@ -1,7 +1,7 @@
 ---
 layout: post
 pair: fine-tea
-title: "Fine Tea for Gentlemen 2026: Darjeeling, Oolong, Sencha, Matcha and Earl Grey, How to Brew Them and Where to Buy"
+title: "Fine Tea for Gentlemen 2027: Darjeeling, Oolong, Sencha, Matcha and Earl Grey, How to Brew Them and Where to Buy"
 date: 2026-12-09 10:50:00 +0100
 tags: [men]
 description: "A gentleman's guide to fine tea: Darjeeling, Assam, oolong, pu-erh, sencha, gyokuro, matcha and Earl Grey, exact brewing in °C and grams, teaware and tea houses."
@@ -12,7 +12,7 @@ image_credit: "Jahra Tasfia Reza"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/warm-cup-of-tea-pouring-from-ceramic-teapot-34026385/"
-audio: /assets/audio/fine-tea-guide-for-gentlemen-2026.mp3
+audio: /assets/audio/fine-tea-guide-for-gentlemen-2027.mp3
 audio_voice: Andrew
 audio_duration: "25:53"
 audio_chapters:
@@ -26,6 +26,8 @@ audio_chapters:
   - {t: 1083, title: "Which tea houses are worth knowing, and…"}
   - {t: 1249, title: "Is fine tea good for you?"}
   - {t: 1437, title: "FAQ: fine tea for gentlemen"}
+redirect_from:
+  - /2026/12/09/fine-tea-guide-for-gentlemen-2026/
 ---
 
 **Fine tea** is the quieter sibling of the gentleman's coffee ritual. It asks for the same attention to detail, a good scale, water at the right temperature and a few well-chosen vessels, but it rewards you with something coffee cannot offer: a drink that changes from the first steep to the fifth, that can be as light as a spring morning or as deep as a cellar of old oak, and that has been prized in tea houses from Kyoto to Piccadilly for centuries.

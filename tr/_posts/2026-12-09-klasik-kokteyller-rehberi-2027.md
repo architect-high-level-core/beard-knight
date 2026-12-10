@@ -1,7 +1,7 @@
 ---
 layout: post
 pair: classic-cocktails
-title: "Beyefendiler İçin Klasik Kokteyller Rehberi 2026: Martini, Old Fashioned, Negroni ve Manhattan Nasıl Yapılır?"
+title: "Beyefendiler İçin Klasik Kokteyller Rehberi 2027: Martini, Old Fashioned, Negroni ve Manhattan Nasıl Yapılır?"
 date: 2026-12-09 05:30:00 +0100
 tags: [men]
 description: "Klasik kokteyller rehberi: Martini, Old Fashioned, Negroni ve Manhattan tarifleri, evde bar ekipmanları, buz, karıştırma tekniği ve premium bardak önerileri."
@@ -12,6 +12,8 @@ image_credit: "Benoit Roy"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/classic-martini-with-olive-on-a-bar-table-36562983/"
+redirect_from:
+  - /tr/2026/12/09/klasik-kokteyller-rehberi-2026/
 ---
 
 **Klasik kokteyller**, bir içkiyi sıradan bir anın ötesine taşıyan küçük ritüellerdir. Evine gelen dostuna buz gibi bir Martini hazırlayan, kristal bardakta dengeli bir Old Fashioned karıştıran ya da yemek öncesi yakut renkli bir Negroni sunan beyefendi gösteriş yapmaz; misafirperverliği zarafet ve özenle sunar. Tıpkı iyi dikilmiş bir takım elbise ya da parlatılmış bir çift oxford ayakkabı gibi, doğru yapılmış bir kokteyl de zahmetsiz görünür ama arkasında bilgi ve disiplin vardır.

@@ -1,17 +1,19 @@
 ---
 layout: post
 pair: cufflinks-studs
-title: "Kol Düğmesi, Kravat İğnesi ve Smokin Düğmesi Rehberi 2026: Hangi Durumda Ne Takılır, Malzeme, Kapanış ve Türkiye'de Nereden Alınır"
+title: "Kol Düğmesi, Kravat İğnesi ve Smokin Düğmesi Rehberi 2027: Hangi Durumda Ne Takılır, Malzeme, Kapanış ve Türkiye'de Nereden Alınır"
 date: 2026-12-09 10:30:00 +0100
 tags: [men]
 description: "Kol düğmesi, kravat iğnesi ve smokin gömlek düğmesi rehberi: iş, smokin, frak ve yılbaşında ne takılır, malzeme ve kapanış seçimi, Türkiye'de nereden alınır."
-keywords: "kol düğmesi, kol düğmesi nasıl takılır, hangi gömleğe kol düğmesi takılır, duble manşet, Fransız manşet, smokin gömlek düğmesi, smokin kol düğmesi, sedef kol düğmesi, oniks kol düğmesi, mineli kol düğmesi, gümüş kol düğmesi, 925 ayar gümüş kol düğmesi, kravat iğnesi, kravat iğnesi nasıl takılır, kravat iğnesi nereye takılır, saat ve kol düğmesi uyumu, alyans ve kol düğmesi, damatlık kol düğmesi, nikâh kol düğmesi, yılbaşı hediyesi erkek, erkek hediye kol düğmesi, monogram kol düğmesi, Beymen Boga kol düğmesi, Vakko kol düğmesi, Montblanc kol düğmesi, Mardin telkari kol düğmesi, Abdullah Kiğılı kol düğmesi, kol düğmesi kapanış türleri, kol düğmesi bakımı, lüks erkek aksesuarları 2026"
+keywords: "kol düğmesi, kol düğmesi nasıl takılır, hangi gömleğe kol düğmesi takılır, duble manşet, Fransız manşet, smokin gömlek düğmesi, smokin kol düğmesi, sedef kol düğmesi, oniks kol düğmesi, mineli kol düğmesi, gümüş kol düğmesi, 925 ayar gümüş kol düğmesi, kravat iğnesi, kravat iğnesi nasıl takılır, kravat iğnesi nereye takılır, saat ve kol düğmesi uyumu, alyans ve kol düğmesi, damatlık kol düğmesi, nikâh kol düğmesi, yılbaşı hediyesi erkek, erkek hediye kol düğmesi, monogram kol düğmesi, Beymen Boga kol düğmesi, Vakko kol düğmesi, Montblanc kol düğmesi, Mardin telkari kol düğmesi, Abdullah Kiğılı kol düğmesi, kol düğmesi kapanış türleri, kol düğmesi bakımı, lüks erkek aksesuarları 2027"
 image_alt: "Lacivert takım elbise ceketine mavi kurutulmuş çiçekli yaka çiçeği takılan damat detayı"
 image: /assets/img/tr-2026-12-09-kol-dugmesi-kravat-igne-ve-smokin-dugmesi-rehberi-2026.jpg
 image_credit: "Ebru DOĞAN"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/a-man-in-a-suit-is-putting-a-boutonniere-on-a-man-s-lapel-17717574/"
+redirect_from:
+  - /tr/2026/12/09/kol-dugmesi-kravat-igne-ve-smokin-dugmesi-rehberi-2026/
 ---
 
 Kol düğmesi duble manşetli bir gömleğin kolunu kapatır, smokin gömlek düğmesi akşam gömleğinin önünü kapatır, kravat iğnesi ise kravatı gömleğe sabitler. Üçü de küçüktür ve takım elbiseyle birlikte erkeğin taktığı neredeyse tek mücevherdir. Bu rehber iş hayatında, smokinde, fraklı davetlerde, düğünde, nikâhta ve yılbaşı sezonunda ne takılacağını, hangi malzemenin ve kapanışın tercih edileceğini, saat ve yüzükle nasıl uyum sağlanacağını ve Türkiye'de nereden alınacağını anlatıyor. Fiyatlar ürün sayfalarında göründüğü gibi verilmiştir ve değişebilir.

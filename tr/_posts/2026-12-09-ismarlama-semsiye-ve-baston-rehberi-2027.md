@@ -1,7 +1,7 @@
 ---
 layout: post
 pair: bespoke-umbrellas
-title: "Beyefendiler İçin El Yapımı Şemsiye ve Baston Rehberi 2026: Brigg, Fox, James Smith, Maglia, Pasotti ve Türkiye'de Nereden Alınır?"
+title: "Beyefendiler İçin El Yapımı Şemsiye ve Baston Rehberi 2027: Brigg, Fox, James Smith, Maglia, Pasotti ve Türkiye'de Nereden Alınır?"
 date: 2026-12-09 10:40:00 +0100
 tags: [men]
 description: "Erkekler için lüks şemsiye ve baston rehberi: Londra klasikleri, İtalyan ustalar, sap ve iskelet seçimi, Türkiye'de nereden alınır, baston görgüsü ve şemsiye bakımı."
@@ -12,6 +12,8 @@ image_credit: "Burak Arlı"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/waterfront-with-a-tower-and-gray-overcast-20531321/"
+redirect_from:
+  - /tr/2026/12/09/ismarlama-semsiye-ve-baston-rehberi-2026/
 ---
 
 Çoğu erkek şemsiyeyi, yağmur başladıktan sonra bir köşede satın aldığı ve bir hafta sonra taksi koltuğunda unuttuğu bir eşya olarak bilir. Bir beyefendinin şemsiyesi ise bambaşka bir nesnedir: tek parça ahşaptan çıkan bir gövde, buharla eğilmiş bir sap, panel panel kesilip dikilen bir kumaş ve otuz yıl sonra bile usta elinde onarılabilen bir iskelet. Yanında onun daha eski dostu **baston** durur; yüzyıllardır şık erkeğin işareti olan bu aksesuar, sessiz lüksün yeniden önem kazandığı bugünlerde zarafetle geri dönüyor.

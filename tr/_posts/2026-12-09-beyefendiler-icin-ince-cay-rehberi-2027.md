@@ -1,7 +1,7 @@
 ---
 layout: post
 pair: fine-tea
-title: "Beyefendiler İçin İnce Çay Rehberi 2026: Rize Çayından Darjeeling, Oolong, Matcha ve Earl Grey'e, Doğru Demleme ve Türkiye'de Nereden Alınır"
+title: "Beyefendiler İçin İnce Çay Rehberi 2027: Rize Çayından Darjeeling, Oolong, Matcha ve Earl Grey'e, Doğru Demleme ve Türkiye'de Nereden Alınır"
 date: 2026-12-09 10:50:00 +0100
 tags: [men]
 description: "Türk çay kültüründen premium çaylara geçiş rehberi: Darjeeling, Assam, Earl Grey, oolong, pu-erh, matcha, °C ve gram olarak demleme, çay takımı ve Türkiye'de nereden alınır."
@@ -12,6 +12,8 @@ image_credit: "Bekir Büyükgöz"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/traditional-turkish-tea-in-tulip-glass-39851635/"
+redirect_from:
+  - /tr/2026/12/09/beyefendiler-icin-ince-cay-rehberi-2026/
 ---
 
 **İnce çay**, Türkiye'de zaten bildiğimiz bir ritüelin bir üst basamağıdır. Biz çayı hayatımızın her anına yerleştirmiş bir ülkeyiz: sabah kahvaltısında, iş görüşmesinde, misafir ağırlarken, sohbetin ortasında. Ancak aynı ülke, çayı genellikle tek bir tarzda, demlikte uzun demlenmiş koyu bir içecek olarak tanır. Oysa çay bitkisi, Darjeeling'in çiçeksi ilkbahar hasadından Tayvan'ın kremamsı oolong'una, Japonya'nın köpüklü matcha kasesinden Yunnan'ın toprağımsı pu-erh'ine uzanan bir tat dünyası sunar.
