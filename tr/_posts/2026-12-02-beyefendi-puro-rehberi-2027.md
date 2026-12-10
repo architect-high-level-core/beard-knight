@@ -80,7 +80,7 @@ Loin Shop, Davidoff'u lüks puro segmentinin en önemli temsilcilerinden biri ol
 
 Kaynak: [Padrón – 1964 Anniversary Series](https://padron.com/padron-1964-anniversary-series/) · [Cigar Aficionado – 10 Things To Know About Fuente Fuente OpusX](https://www.cigaraficionado.com/index.php/article/10-things-to-know-about-fuente-fuente-opusx) · [Cigar Aficionado – The Best Cigars of 2025](https://www.cigaraficionado.com/article/the-best-cigars-of-2025) · [Loin Shop – Dünyanın En İyi Puro Markaları](https://loinshop.com/dunyanin-en-iyi-puro-markalari-puro-tutkunlarinin-vazgecilmez-tercihleri/)
 
-## 2026'nın puro trendleri neler?
+## 2027'nin puro trendleri neler?
 
 **2026'ya üç şey damga vurdu: Cohiba'nın 60. yıl kutlaması, Habanos'un geç ve dağınık yeni çıkanları ve eleştirmenlerin yıldönümü ürünlerine verdiği not.** Türkiye'deki okur için bunların bir kısmı duty free ya da yetkili satış noktalarıyla sınırlı olduğundan, nerede bulunabileceği de önemli.
 

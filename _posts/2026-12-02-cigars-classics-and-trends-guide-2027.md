@@ -94,7 +94,7 @@ Davidoff, which presents itself as "Davidoff of Geneva since 1911", sits at the 
 
 Original article: [Padrón – 1964 Anniversary Series](https://padron.com/padron-1964-anniversary-series/) · [Cigar Aficionado – 10 Things To Know About Fuente Fuente OpusX](https://www.cigaraficionado.com/index.php/article/10-things-to-know-about-fuente-fuente-opusx) · [Cigar Aficionado – The Best Cigars of 2025](https://www.cigaraficionado.com/article/the-best-cigars-of-2025)
 
-## What are the cigar trends for 2026?
+## What are the cigar trends for 2027?
 
 **Three things define the 2026 cigar year: a Cohiba anniversary, a late and scattered run of Habanos releases, and a market that prizes the toro size.** Beyond those, critics are rewarding anniversary editions, small-batch Nicaraguan cigars and, occasionally, a very thin lancero.
 
