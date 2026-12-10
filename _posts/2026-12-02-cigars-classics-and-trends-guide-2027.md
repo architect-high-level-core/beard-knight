@@ -27,6 +27,19 @@ audio_chapters:
   - {t: 999, title: "Which accessories belong in a…"}
   - {t: 1149, title: "What do reputable sources say about…"}
   - {t: 1236, title: "FAQ: Cigar questions men ask most"}
+audio_de: /assets/audio/cigars-classics-and-trends-guide-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "27:55"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 221, title: "Welche klassischen Zigarren aller…"}
+  - {t: 421, title: "Welche nicht kubanischen Zigarren sind…"}
+  - {t: 601, title: "Was sind die Zigarrentrends für 2027?"}
+  - {t: 884, title: "Wie lagert man Zigarren und richtet…"}
+  - {t: 1086, title: "Wie schneidet man eine Zigarre richtig…"}
+  - {t: 1251, title: "Welches Zubehör gehört zur…"}
+  - {t: 1422, title: "Was sagen seriöse Quellen zu Zigarren…"}
+  - {t: 1523, title: "Häufige Fragen"}
 ---
 
 **A great cigar evening comes down to four decisions: which cigar, how it is stored, how it is cut and how it is lit.** Start with a proven classic, Cuban or from the New World, keep it at roughly 65–72% relative humidity and about 21 °C, remove only 2–3 mm of the cap with a sharp cutter, and toast the foot with an odourless flame before you draw. This guide follows the people who set the standard: Habanos, S.A., Cigar Aficionado's blind-tasting editors, Padrón and Fuente, the humidity specialists at Boveda, and the leading accessory houses.
