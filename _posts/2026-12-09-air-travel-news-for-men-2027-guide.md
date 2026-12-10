@@ -26,6 +26,20 @@ audio_chapters:
   - {t: 1313, title: "How do you look after skin and beard on…"}
   - {t: 1479, title: "Product picks"}
   - {t: 1614, title: "Frequently asked questions about air…"}
+audio_de: /assets/audio/air-travel-news-for-men-2027-guide-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "36:13"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 242, title: "Haben sich die Flüssigkeitsregeln mit…"}
+  - {t: 659, title: "Was bedeuten EES und ETIAS für…"}
+  - {t: 848, title: "Was passiert, wenn man 2027 ohne REAL…"}
+  - {t: 1007, title: "Haben sich die Regeln für Handgepäck…"}
+  - {t: 1215, title: "Was ist 2027 neu in den Premium-Kabinen?"}
+  - {t: 1383, title: "Wie schützt man seinen Körper auf einem…"}
+  - {t: 1600, title: "Wie pflegt man Haut und Bart auf einem…"}
+  - {t: 1807, title: "Produktempfehlungen"}
+  - {t: 1977, title: "Häufige Fragen"}
 ---
 
 The traveling gentleman's checklist has changed more in the past twelve months than in the previous ten years. Security lanes now scan bags in three dimensions. Europe has stopped stamping passports and started recording faces and fingerprints. A driver's licence that was good enough for a domestic flight in 2024 can now cost US$45 and an extra half hour at the checkpoint. And on the long-haul routes that matter most to business travelers, the airlines are quietly rebuilding their top cabins.

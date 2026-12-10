@@ -28,6 +28,20 @@ audio_chapters:
   - {t: 1083, title: "Which tea houses are worth knowing, and…"}
   - {t: 1249, title: "Is fine tea good for you?"}
   - {t: 1437, title: "FAQ: fine tea for gentlemen"}
+audio_de: /assets/audio/fine-tea-guide-for-gentlemen-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "31:01"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 211, title: "Was macht einen Tee „edel“, und welche…"}
+  - {t: 353, title: "Wie unterscheiden sich Darjeeling First…"}
+  - {t: 646, title: "Was sind Oolong und Pu-Erh, und warum…"}
+  - {t: 775, title: "Was sind Sencha, Gyokuro und Matcha…"}
+  - {t: 910, title: "Wie brüht man Tee richtig auf?"}
+  - {t: 1181, title: "Welches Teegeschirr sollte ein…"}
+  - {t: 1317, title: "Welche Teehäuser sollte man kennen, und…"}
+  - {t: 1510, title: "Ist edler Tee gesund?"}
+  - {t: 1720, title: "Häufige Fragen"}
 ---
 
 **Fine tea** is the quieter sibling of the gentleman's coffee ritual. It asks for the same attention to detail, a good scale, water at the right temperature and a few well-chosen vessels, but it rewards you with something coffee cannot offer: a drink that changes from the first steep to the fifth, that can be as light as a spring morning or as deep as a cellar of old oak, and that has been prized in tea houses from Kyoto to Piccadilly for centuries.

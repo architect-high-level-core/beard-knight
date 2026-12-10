@@ -28,6 +28,20 @@ audio_chapters:
   - {t: 1116, title: "How do you make a Manhattan cocktail?"}
   - {t: 1256, title: "How should a gentleman host and drink…"}
   - {t: 1397, title: "Product picks"}
+audio_de: /assets/audio/classic-cocktails-guide-for-gentlemen-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "33:03"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 186, title: "Welche klassischen Cocktails sollte…"}
+  - {t: 345, title: "Welche Barwerkzeuge braucht eine…"}
+  - {t: 565, title: "Geschüttelt oder gerührt"}
+  - {t: 813, title: "Wie macht man einen perfekten Dry…"}
+  - {t: 1019, title: "Wie macht man einen Old Fashioned…"}
+  - {t: 1201, title: "Wie macht man einen klassischen Negroni?"}
+  - {t: 1376, title: "Wie macht man einen Manhattan Cocktail?"}
+  - {t: 1549, title: "Wie bewirtet und trinkt ein Gentleman…"}
+  - {t: 1728, title: "Produktempfehlungen"}
 ---
 
 **Classic cocktails** are the small rituals that separate a drink from an occasion. A gentleman who can stir a proper Martini, build a balanced Old Fashioned, pour a Manhattan into a chilled Nick & Nora glass and set down a ruby-red Negroni for a guest is not showing off. He is offering hospitality with precision, the same quality that makes a well-cut suit or a polished pair of oxfords feel effortless.

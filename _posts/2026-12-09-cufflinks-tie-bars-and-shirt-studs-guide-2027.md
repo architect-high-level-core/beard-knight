@@ -28,6 +28,20 @@ audio_chapters:
   - {t: 888, title: "How Do You Match Cufflinks With a Watch…"}
   - {t: 984, title: "Which Jewellers and Pieces Are Worth…"}
   - {t: 1152, title: "Frequently Asked Questions About…"}
+audio_de: /assets/audio/cufflinks-tie-bars-and-shirt-studs-guide-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "27:40"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 164, title: "Welche Hemden nehmen Manschettenknöpfe…"}
+  - {t: 333, title: "Was sollte man im Büro und zu…"}
+  - {t: 462, title: "Was trägt man zu Black Tie und White…"}
+  - {t: 627, title: "Was sollte man in der Festtagssaison…"}
+  - {t: 765, title: "Welche Materialien und Verschlüsse sind…"}
+  - {t: 1024, title: "Haben Krawattennadeln und…"}
+  - {t: 1173, title: "Wie stimmt man Manschettenknöpfe mit…"}
+  - {t: 1296, title: "Welche Juweliere und Stücke sollte man…"}
+  - {t: 1510, title: "Häufige Fragen"}
 ---
 
 A cufflink closes a French cuff, a shirt stud closes the front of an evening shirt, and a tie bar holds a necktie flat against the shirt. They are small, they are the only jewellery most gentlemen wear with a suit, and they come with more rules than almost any other part of the wardrobe. This guide explains what to wear when, from the office to black tie, white tie and the holiday season, which materials and fastenings are worth paying for, how to match them with your watch and rings, and which jewellers are worth knowing in 2027.

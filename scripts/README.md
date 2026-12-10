@@ -69,3 +69,8 @@ without width/height.
 `/llms.txt`, meta/Open Graph (`_includes/seo.html`) and JSON-LD
 (`_includes/schema.html`). Verification codes go in `_config.yml`
 (`google_site_verification:` / `bing_site_verification:`).
+
+* `make_audio_de.py` – German (Conrad) read-aloud for EN posts that have a German voice script
+  (`<date>-<slug>.voice-de.txt`, `## ` headings = chapters, no sources/captions). Writes only
+  `assets/audio/<slug>-de.mp3` and `audio_de*` front matter (never the English audio fields):
+  `/workspace/.venv-tts/bin/python scripts/make_audio_de.py --chapters --lang de --script FILE _posts/<date>-<slug>.md`

@@ -28,6 +28,20 @@ audio_chapters:
   - {t: 1056, title: "How Do You Care for a Bespoke Leather…"}
   - {t: 1180, title: "Premium Picks Worth Knowing"}
   - {t: 1295, title: "Frequently Asked Questions"}
+audio_de: /assets/audio/bespoke-leather-travel-bags-for-gentlemen-guide-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "30:38"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 233, title: "Was ist der Unterschied zwischen…"}
+  - {t: 445, title: "Welche Londoner Häuser bauen Ihnen eine…"}
+  - {t: 624, title: "Welche amerikanischen Hersteller bieten…"}
+  - {t: 818, title: "Kann man in Paris noch einen Koffer…"}
+  - {t: 1070, title: "Welche japanischen Ateliers nehmen…"}
+  - {t: 1207, title: "Zaumleder, Sattelleder oder Juchtenleder"}
+  - {t: 1360, title: "Wie pflegt man eine maßgefertigte…"}
+  - {t: 1520, title: "Premium-Empfehlungen, die man kennen…"}
+  - {t: 1658, title: "Häufige Fragen"}
 ---
 
 A bespoke leather travel bag is a holdall, duffle, briefcase, garment bag or trunk designed around your brief, cut by hand and built after you order it. Almost everything else sold as "custom" is a smaller step: your initials on a ready-made piece, or your choice of leather, lining and hardware on a pattern that already exists. Both are worth owning. They are simply not the same thing, and the price, the wait and the questions you should ask change with each rung.

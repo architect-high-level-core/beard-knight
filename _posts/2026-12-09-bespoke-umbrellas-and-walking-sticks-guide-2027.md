@@ -28,6 +28,20 @@ audio_chapters:
   - {t: 1187, title: "What is the etiquette for carrying a…"}
   - {t: 1318, title: "How do you dry, care for and store an…"}
   - {t: 1532, title: "Frequently asked questions about…"}
+audio_de: /assets/audio/bespoke-umbrellas-and-walking-sticks-guide-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "35:21"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 218, title: "Warum überhaupt einen maßgefertigten…"}
+  - {t: 381, title: "Welche Londoner Hersteller sind die…"}
+  - {t: 725, title: "Welche italienischen Hersteller sollte…"}
+  - {t: 938, title: "Stockschirm oder Taschenschirm"}
+  - {t: 1155, title: "Welchen Griff sollte man wählen"}
+  - {t: 1345, title: "Wo kann man in den Vereinigten Staaten…"}
+  - {t: 1476, title: "Welche Etikette gilt für das Tragen…"}
+  - {t: 1649, title: "Wie trocknet, pflegt und lagert man…"}
+  - {t: 1926, title: "Häufige Fragen"}
 ---
 
 Most men own an umbrella the way they own a bus ticket: bought in a hurry, used for a week, abandoned in a taxi. A gentleman's umbrella is a different object altogether. It is a **long-lived, hand-finished accessory** with a shaft cut from one piece of wood, a handle steamed into shape, a canopy cut and stitched panel by panel, and a frame that a workshop will happily repair thirty years from now. Alongside it sits its older companion, the **walking stick**, which has been a mark of the well-dressed man for centuries and is quietly returning wherever quiet luxury is taken seriously.
