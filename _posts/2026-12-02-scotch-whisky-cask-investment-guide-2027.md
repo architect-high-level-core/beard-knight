@@ -1,18 +1,18 @@
 ---
 layout: post
 pair: scotch-cask-investment
-title: "Scotch Whisky Cask Investment 2026: How Bonded Casks Work, What They Cost, and How to Avoid the Scams"
+title: "Scotch Whisky Cask Investment 2027: How Bonded Casks Work, What They Cost, and How to Avoid the Scams"
 date: 2026-12-02 11:30:00 +0100
 tags: [men]
 description: "Buying a Scotch whisky cask? How bonded warehouses, duty suspension and delivery orders work, what fees and returns are reported, and how to spot scams."
-keywords: "Scotch whisky cask investment, whisky cask investment 2026, bonded warehouse whisky, duty suspension whisky cask, delivery order whisky cask, WOWGR, Excise Notice 196, whisky cask scams, FCA whisky cask warning, whisky cask storage fees, bottling a whisky cask, whisky cask exit strategy, ex-bourbon vs sherry cask value, Scotch whisky tariff 2026, importing Scotch whisky to the US, TTB personal importation, cask whisky returns, Knight Frank whisky index, Scotch Whisky Association cask guidance"
+keywords: "Scotch whisky cask investment, whisky cask investment 2027, bonded warehouse whisky, duty suspension whisky cask, delivery order whisky cask, WOWGR, Excise Notice 196, whisky cask scams, FCA whisky cask warning, whisky cask storage fees, bottling a whisky cask, whisky cask exit strategy, ex-bourbon vs sherry cask value, Scotch whisky tariff 2026, importing Scotch whisky to the US, TTB personal importation, cask whisky returns, Knight Frank whisky index, Scotch Whisky Association cask guidance"
 image_alt: "Stacks of weathered Scotch whisky casks in an open-air cooperage yard under an overcast sky near Dufftown, Scotland"
 image: /assets/img/2026-12-02-scotch-whisky-cask-investment-guide-2026.jpg
 image_credit: "Geert Rozendom"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/whisky-barrels-stacked-at-a-scottish-distillery-34635801/"
-audio: /assets/audio/scotch-whisky-cask-investment-guide-2026.mp3
+audio: /assets/audio/scotch-whisky-cask-investment-guide-2027.mp3
 audio_voice: Andrew
 audio_duration: "25:35"
 audio_chapters:
@@ -25,6 +25,8 @@ audio_chapters:
   - {t: 1069, title: "What are the risks and scams, and how…"}
   - {t: 1268, title: "Which bottles show you what cask styles…"}
   - {t: 1394, title: "Frequently Asked Questions"}
+redirect_from:
+  - /2026/12/02/scotch-whisky-cask-investment-guide-2026/
 ---
 
 **A Scotch whisky cask is a physical asset held in an HMRC-approved bonded warehouse in Scotland, and it is a speculative, unregulated one.** While the cask stays in bond, no UK excise duty is due on the spirit and sales inside the warehousing regime are disregarded for VAT; duty and VAT arrive only when the whisky is released for consumption. Against that, the Scotch Whisky Association (SWA) states plainly that there is "no regulated market" for casks, no published price list and no established way to sell, and that the only certainty about owning one is that it will lose roughly 2% of its contents to evaporation each year. This guide is written for the international buyer, with the United States in mind: how bonded storage works, what ownership paperwork should exist, how cask type drives value, what fees and returns sources report, how to exit, and how to spot the schemes behind more than £50 million in reported losses.

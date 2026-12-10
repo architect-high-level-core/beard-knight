@@ -1,7 +1,7 @@
 ---
 layout: post
 pair: scotch-cask-investment
-title: "İskoç Viskisi Fıçı Yatırımı Rehberi 2026: Antrepo, ÖTV, Mülkiyet Belgesi, Maliyetler ve Dolandırıcılık Uyarıları"
+title: "İskoç Viskisi Fıçı Yatırımı Rehberi 2027: Antrepo, ÖTV, Mülkiyet Belgesi, Maliyetler ve Dolandırıcılık Uyarıları"
 date: 2026-12-02 11:30:00 +0100
 tags: [men]
 description: "İskoç viski fıçısı yatırımı nasıl işler? Antrepoda vergi askısı, mülkiyet belgesi, maliyetler, bildirilen getiriler, Türkiye'de ÖTV ve dolandırıcılık riskleri."
@@ -12,6 +12,8 @@ image_credit: "Airam Dato-on"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/cocktail-in-glass-at-bar-counter-16806671/"
+redirect_from:
+  - /tr/2026/12/02/iskoc-viskisi-fici-yatirimi-rehberi-2026/
 ---
 
 **İskoç viskisi fıçısı, İskoçya'daki vergi askılı (antrepo) bir depoda duran, henüz şişelenmemiş ve piyasası düzenlenmemiş bir ham içkidir; bu yüzden yatırım olarak değil, yüksek riskli bir alternatif varlık olarak okunmalıdır.** Fıçı antrepoda kaldığı sürece Birleşik Krallık'ta tüketim vergisi (excise duty) ödenmez; vergi, içki tüketime çıkarıldığında doğar. Buna karşılık İskoç Viski Birliği (SWA) fıçılar için "düzenlenmiş bir piyasa", resmî fiyat listesi veya yerleşik bir satış mekanizması bulunmadığını açıkça yazıyor ve fıçı sahibi olmanın tek kesin sonucunun her yıl içeriğin kabaca %2'sini buharlaşmayla kaybetmek olduğunu hatırlatıyor. Bu rehber Türkiye'den bakan yatırımcı içindir: antrepo ve mülkiyet belgesi nasıl işler, fıçı türü değeri nasıl etkiler, hangi maliyetler ve getiriler bildiriliyor, şişeyi Türkiye'ye getirmek vergi ve mevzuat açısından ne anlama geliyor, dolandırıcılığı nasıl tanırsınız. Bu yazı yalnızca bilgilendirme amaçlıdır.

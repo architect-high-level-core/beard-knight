@@ -1,17 +1,19 @@
 ---
 layout: post
 pair: cigars-classics-trends
-title: "Beyefendiler İçin Puro Rehberi 2026: Küba ve Yeni Dünya Klasikleri, Yeni Çıkanlar, Humidor'da Saklama, Doğru Kesim ve Yakma"
+title: "Beyefendiler İçin Puro Rehberi 2027: Küba ve Yeni Dünya Klasikleri, Yeni Çıkanlar, Humidor'da Saklama, Doğru Kesim ve Yakma"
 date: 2026-12-02 11:35:00 +0100
 tags: [men]
 description: "Cohiba, Montecristo, Padrón, OpusX ve 2026 yenilikleri; humidor nemi, doğru kesim ve yakma, Türkiye'de puro satış noktaları ve gümrük hakkı: beyefendi puro rehberi."
-keywords: "puro rehberi 2026, en iyi puro markaları, Küba purosu, Cohiba Talismán, Cohiba Siglo, Montecristo No. 2, Partagás Serie D No. 4, Romeo y Julieta Churchill, Padrón 1964 Anniversary, Fuente Fuente OpusX, Davidoff puro, puro nasıl kesilir, puro nasıl yakılır, humidor nedir, humidor nem oranı kaç olmalı, Boveda 69, puro saklama, puro kesici, puro çakmağı, Türkiye'de puro nereden alınır, İstanbul Havalimanı Habanos, puro gümrük hakkı, puro sağlığa zararları"
+keywords: "puro rehberi 2027, en iyi puro markaları, Küba purosu, Cohiba Talismán, Cohiba Siglo, Montecristo No. 2, Partagás Serie D No. 4, Romeo y Julieta Churchill, Padrón 1964 Anniversary, Fuente Fuente OpusX, Davidoff puro, puro nasıl kesilir, puro nasıl yakılır, humidor nedir, humidor nem oranı kaç olmalı, Boveda 69, puro saklama, puro kesici, puro çakmağı, Türkiye'de puro nereden alınır, İstanbul Havalimanı Habanos, puro gümrük hakkı, puro sağlığa zararları"
 image_alt: "Kahverengi ceketli, gözlüklü bir beyefendi beyaz koltukta puro tutarken kol saatine bakıyor – beyefendiler için puro rehberi"
 image: /assets/img/tr-2026-12-02-beyefendi-puro-rehberi-2026.jpg
 image_credit: "Andrea Piacquadio"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/photo-of-man-in-black-suit-sitting-on-white-couch-smoking-a-cigar-while-looking-at-the-time-3760406/"
+redirect_from:
+  - /tr/2026/12/02/beyefendi-puro-rehberi-2026/
 ---
 
 **İyi bir puro keyfi dört kararın toplamıdır: doğru puro, doğru saklama, doğru kesim ve doğru yakış.** Klasik bir Küba ya da Yeni Dünya purosuyla başlayın, onu yaklaşık %65–72 nemde ve 18–21 °C'de bekletin, başlığın yalnızca 2–3 mm'sini keskin bir kesiciyle alın, ayak kısmını kokusuz bir alevle eşit biçimde kızartın ve dumanı içinize çekmeden, acele etmeden içine alın. Bu rehber, Habanos, S.A. gibi üreticilerin resmi kılavuzlarını, Cigar Aficionado'nun kör tadım ekibini, Padrón ve Fuente'yi, Boveda'yı ve Türkiye'deki puro uzmanlarının yazılarını bir araya getiriyor.

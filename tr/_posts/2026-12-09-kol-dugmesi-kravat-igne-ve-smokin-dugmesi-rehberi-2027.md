@@ -107,7 +107,7 @@ Kaynak: [Definition: What Is White Tie? – Gentleman's Gazette](https://www.gen
 
 ## Yılbaşı ve Hediye Sezonunda Kol Düğmesi
 
-Yılbaşı davetinde duble manşetli bir gömlek ve sade bir kol düğmesi iyi bir seçimdir. Sade gümüş ya da altın, koyu yeşil ya da bordo bir mine ayrıntı bu sezonda yerini bulur. Smokinli bir yılbaşı gecesi için yukarıdaki sedef ve oniks kuralları geçerlidir. Gece için [yılbaşı ve davet giyimi rehberimize](/tr/2026/11/08/yilbasi-ve-davet-giyimi-2026-kokteyl-smokin-ve-balikci-yaka/) ve [yılbaşı daveti adabı yazımıza](/tr/2026/12/05/yilbasi-daveti-adabi-2026-beyefendiler-icin-hediye-kadeh-ve-tesekkur-rehberi/) göz atın.
+Yılbaşı davetinde duble manşetli bir gömlek ve sade bir kol düğmesi iyi bir seçimdir. Sade gümüş ya da altın, koyu yeşil ya da bordo bir mine ayrıntı bu sezonda yerini bulur. Smokinli bir yılbaşı gecesi için yukarıdaki sedef ve oniks kuralları geçerlidir. Gece için [yılbaşı ve davet giyimi rehberimize](/tr/2026/11/08/yilbasi-ve-davet-giyimi-2026-kokteyl-smokin-ve-balikci-yaka/) ve [yılbaşı daveti adabı yazımıza](/tr/2026/12/05/yilbasi-daveti-adabi-2027-beyefendiler-icin-hediye-kadeh-ve-tesekkur-rehberi/) göz atın.
 
 Kol düğmesi iyi bir hediyedir. Esgue harfli bir modelin kişisel bir imzaya ve anlamlı bir jeste dönüşebildiğini yazıyor. Kiğılı ise monogram gravürlü ya da kişisel anlam taşıyan modelleri ve kaliteli bir sunum kutusunu öneriyor. Abdullah Kiğılı'nın Siyah Hediye Kutulu Taşlı Kol Düğmesi pirinçten üretilmiştir ve sayfada 1.390 TL olarak görünür. Hediye vermeden önce alacak kişinin duble manşetli gömleği olup olmadığını kontrol edin, aksi halde bir kravat iğnesi daha çok kullanılır.
 

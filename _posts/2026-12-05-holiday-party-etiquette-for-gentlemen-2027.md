@@ -1,18 +1,18 @@
 ---
 layout: post
 pair: holiday-party-etiquette
-title: "Holiday Party Etiquette for Gentlemen 2026: Host Gifts, Toasts and Thank-You Notes"
+title: "Holiday Party Etiquette for Gentlemen 2027: Host Gifts, Toasts and Thank-You Notes"
 date: 2026-12-05 05:30:00 +0100
 tags: [men]
-description: "Holiday party etiquette for gentlemen in 2026: RSVP and arrival, premium host gifts, toasts, office party conduct, drinking with grace and thank-you notes."
-keywords: "holiday party etiquette, holiday party etiquette for men, gentleman etiquette 2026, host gift etiquette, hostess gift ideas, luxury host gifts, what to bring to a holiday party, office holiday party etiquette, Christmas party manners, how to give a toast, toast etiquette, RSVP etiquette, when to arrive at a party, drinking etiquette, thank-you note etiquette, handwritten thank-you note, festive attire for men, Diptyque candle gift, Trudon candle, Smythson correspondence cards, December dinner party guest"
+description: "Holiday party etiquette for gentlemen in 2027: RSVP and arrival, premium host gifts, toasts, office party conduct, drinking with grace and thank-you notes."
+keywords: "holiday party etiquette, holiday party etiquette for men, gentleman etiquette 2027, host gift etiquette, hostess gift ideas, luxury host gifts, what to bring to a holiday party, office holiday party etiquette, Christmas party manners, how to give a toast, toast etiquette, RSVP etiquette, when to arrive at a party, drinking etiquette, thank-you note etiquette, handwritten thank-you note, festive attire for men, Diptyque candle gift, Trudon candle, Smythson correspondence cards, December dinner party guest"
 image_alt: "Champagne bottles and crystal flutes on a festive table with golden holiday lights, setting the scene for holiday party etiquette"
 image: /assets/img/2026-12-05-holiday-party-etiquette-for-gentlemen-2026.jpg
 image_credit: "Pavel Danilyuk"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/close-up-photo-of-champagne-bottles-and-wine-glasses-6405650/"
-audio: /assets/audio/holiday-party-etiquette-for-gentlemen-2026.mp3
+audio: /assets/audio/holiday-party-etiquette-for-gentlemen-2027.mp3
 audio_voice: Andrew
 audio_duration: "22:57"
 audio_chapters:
@@ -26,11 +26,13 @@ audio_chapters:
   - {t: 1058, title: "When and how should you send a…"}
   - {t: 1189, title: "Product picks"}
   - {t: 1283, title: "FAQ: holiday party etiquette for…"}
+redirect_from:
+  - /2026/12/05/holiday-party-etiquette-for-gentlemen-2026/
 ---
 
 December fills the calendar fast. There is the partner's dinner on Friday, the client cocktail evening on Tuesday, the neighbor's open house, the company holiday party at a hotel ballroom, and at least one candlelit table where the host has been cooking since noon. Every one of those invitations is a small test. Not of your wallet, and not of your tailoring alone, but of how you behave as a guest.
 
-Holiday party etiquette for gentlemen comes down to one idea: **make the host's evening easier, never harder.** Everything else, from the host gift you carry through the door to the thank-you note you post two days later, follows from that rule. This guide gathers the most current advice from American etiquette authorities, including the Emily Post Institute, The Protocol School of Texas, The Protocol School of Palm Beach and *Top Chef* judge Gail Simmons, and translates it into a clear playbook for men with standards in 2026.
+Holiday party etiquette for gentlemen comes down to one idea: **make the host's evening easier, never harder.** Everything else, from the host gift you carry through the door to the thank-you note you post two days later, follows from that rule. This guide gathers the most current advice from American etiquette authorities, including the Emily Post Institute, The Protocol School of Texas, The Protocol School of Palm Beach and *Top Chef* judge Gail Simmons, and translates it into a clear playbook for men with standards in 2027.
 
 > **Key takeaways**
 > - **RSVP promptly and arrive on time, never early.** Five to ten minutes after the stated time is acceptable; "fashionably late" is not.
@@ -41,7 +43,7 @@ Holiday party etiquette for gentlemen comes down to one idea: **make the host's 
 > - **Drink with grace.** A sip is enough for a toast, and you can toast with any beverage.
 > - **Write a handwritten thank-you note within 24 to 48 hours,** naming a specific detail of the evening.
 
-## What is holiday party etiquette, and why does it still matter in 2026?
+## What is holiday party etiquette, and why does it still matter in 2027?
 
 **Holiday party etiquette is the set of courtesies a guest observes from invitation to thank-you note so the host can enjoy their own party.** It covers how you reply, when you arrive, what you bring, how you speak, how you drink and how you show gratitude afterward.
 
