@@ -28,6 +28,20 @@ audio_chapters:
   - {t: 1058, title: "When and how should you send a…"}
   - {t: 1189, title: "Product picks"}
   - {t: 1283, title: "FAQ: holiday party etiquette for…"}
+audio_de: /assets/audio/holiday-party-etiquette-for-gentlemen-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "31:07"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 260, title: "Wie früh sollte man zusagen, und wann…"}
+  - {t: 488, title: "Was ist das richtige Gastgeschenk für…"}
+  - {t: 728, title: "Sollte man ein Gericht mitbringen oder…"}
+  - {t: 889, title: "Wie hält man einen festlichen…"}
+  - {t: 1068, title: "Wie sollte sich ein Gentleman auf der…"}
+  - {t: 1262, title: "Wie trinkt man auf Festtagspartys mit…"}
+  - {t: 1451, title: "Wann und wie sollte man nach einer…"}
+  - {t: 1623, title: "Produktempfehlungen"}
+  - {t: 1724, title: "Häufige Fragen"}
 ---
 
 December fills the calendar fast. There is the partner's dinner on Friday, the client cocktail evening on Tuesday, the neighbor's open house, the company holiday party at a hotel ballroom, and at least one candlelit table where the host has been cooking since noon. Every one of those invitations is a small test. Not of your wallet, and not of your tailoring alone, but of how you behave as a guest.
