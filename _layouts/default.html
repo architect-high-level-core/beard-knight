@@ -134,6 +134,12 @@ mark.hl.hl-cur{background:var(--accent);color:#fff;box-shadow:none}
 .ap-time{flex:0 0 auto;font-variant-numeric:tabular-nums;color:var(--ink)}
 .ap-voice{flex:0 0 auto;text-transform:uppercase;letter-spacing:.14em;font-size:.62rem}
 @media(max-width:600px){.ap-voice{flex-basis:100%;padding-left:6.75rem;margin-top:-.4rem}.ap-mini{min-height:2.25rem;padding:0 .8rem}}
+/* second (German) player, only rendered when a post has audio_de */
+.ap-de{margin-top:1.1rem;padding-top:.9rem;border-top:1px solid var(--line)}
+.ap-lang{all:unset;box-sizing:border-box;flex:1 0 100%;display:block;min-height:1.25rem;cursor:pointer;text-transform:uppercase;letter-spacing:.14em;font-size:.62rem;line-height:1.25rem;color:var(--ink);-webkit-tap-highlight-color:transparent}
+.ap-lang::before{content:"";display:inline-block;width:.4rem;height:.4rem;margin-right:.5rem;border-radius:50%;background:var(--accent);vertical-align:.08rem}
+.ap-lang:hover{color:var(--accent)}
+.ap-de .ap-now::before{content:"Kapitel · "}
 /* chapters (only rendered when a post has audio_chapters) */
 .ap-track{position:relative;flex:1 1 8rem;min-width:6rem;height:1.5rem;display:block}
 .ap-track .ap-seek{display:block;width:100%;min-width:0}
@@ -192,6 +198,11 @@ body.hb-on{padding-bottom:6rem}
 .ap-mini .i-pause,.ap-mini[data-state="playing"] .i-play{display:none}.ap-mini[data-state="playing"] .i-pause{display:block}
 .ap-mini[data-state="playing"],.ap-mini[data-state="paused"]{border-color:var(--accent);color:var(--ink)}
 .ap-mini-time{font-variant-numeric:tabular-nums;opacity:.8}.ap-mini-time:empty{display:none}
+/* row of homepage mini buttons: English "Listen" + German "AT" (only when the post has audio_de) */
+.ap-minis{display:flex;flex-wrap:wrap;align-items:center;gap:.4rem;margin-top:.55rem;max-width:100%}
+.ap-minis .ap-mini{margin-top:0}
+.ap-mini-de{gap:.3rem;padding:0 .6rem;letter-spacing:.14em}
+@media(max-width:600px){.ap-mini-de{padding:0 .65rem}}
 /* byline author, related, footer, about/404 */
 .visually-hidden{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 .byline .by{color:var(--muted)}
