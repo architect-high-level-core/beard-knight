@@ -12,6 +12,20 @@ image_credit: "Ian Ramírez"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/close-up-of-wine-bottles-lying-in-rows-in-a-wine-cellar-19714331/"
+audio: /assets/audio/gentlemans-red-wine-guide-2027.mp3
+audio_voice: Andrew
+audio_duration: "28:55"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 155, title: "What Defines a Great Red Wine?"}
+  - {t: 321, title: "Which Classic Red Grapes and Regions…"}
+  - {t: 587, title: "How Do You Read a Wine Label and Choose…"}
+  - {t: 770, title: "What Serving Temperature and Decanting…"}
+  - {t: 1006, title: "Which Glassware Should You Choose for…"}
+  - {t: 1134, title: "How Do You Pair Red Wine with Steak and…"}
+  - {t: 1295, title: "How Should You Store Red Wine and Serve…"}
+  - {t: 1481, title: "Which Premium Red Wine Accessories Are…"}
+  - {t: 1609, title: "FAQ: The Gentleman's Red Wine Guide 2027"}
 ---
 
 **A gentleman does not need a cellar full of rare bottles to enjoy red wine well; he needs to know what is in his glass, how to choose the next bottle, and how to serve it so that it shows its best.** This gentleman's red wine guide for 2027 walks through the essentials in order: what separates a great red from a merely expensive one, the classic grapes and regions worth knowing, how to read a label, the right serving temperature in °C, when and how to decant, which glasses matter, how to pair red wine with steak and other dishes, and how to store bottles and handle wine at the table with quiet confidence.
