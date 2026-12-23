@@ -12,6 +12,32 @@ image_credit: "Igor La Prado"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/elegant-man-in-tuxedo-buttoning-jacket-39117653/"
+audio: /assets/audio/velvet-smoking-jackets-and-lounge-jackets-guide-2027.mp3
+audio_voice: Andrew
+audio_duration: "44:39"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 257, title: "What Separates a Smoking Jacket, a…"}
+  - {t: 712, title: "Which Velvet Cloths, Pile Weaves and…"}
+  - {t: 1182, title: "Which Colours, Proportions and Bespoke…"}
+  - {t: 1499, title: "Which Savile Row, Jermyn Street and US…"}
+  - {t: 1833, title: "How Should You Style a Velvet Smoking…"}
+  - {t: 2117, title: "How Do You Care for, Steam, Travel With…"}
+  - {t: 2357, title: "Which Premium Velvet Smoking Jackets…"}
+  - {t: 2468, title: "FAQ: Velvet Smoking Jackets and Lounge…"}
+audio_de: /assets/audio/velvet-smoking-jackets-and-lounge-jackets-guide-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "41:37"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 299, title: "Was unterscheidet ein Smokingjacket…"}
+  - {t: 721, title: "Welche Samtstoffe, Florgewebe und…"}
+  - {t: 1181, title: "Welche Farben, Proportionen und…"}
+  - {t: 1443, title: "Welche Schneider an der Savile Row, der…"}
+  - {t: 1685, title: "Wie stylen Sie ein Samt-Smokingjacket…"}
+  - {t: 1946, title: "Wie pflegen, bedampfen, verpacken und…"}
+  - {t: 2165, title: "Welche Premium-Samt-Smokingjackets…"}
+  - {t: 2284, title: "Häufige Fragen"}
 ---
 
 **A velvet smoking jacket is the single most rewarding piece of evening tailoring a gentleman can own in 2027: warmer, richer and more personal than a standard black-tie jacket, yet effortlessly commanding when hosting at home or stepping into a candlelit winter dinner.** While our [complete tuxedo and tailcoat guide](/2026/12/02/tuxedo-tailcoat-guide-2026/) covers the strict architecture of formal white-tie and black-tie uniforms, this 2027 guide explores the softer, more expressive side of evening dress: traditional smoking jackets, tailored velvet dinner jackets, silk-quilted house and lounge jackets, the heritage mills that weave the finest cut pile, the Savile Row and Jermyn Street tailors who cut them, and the exact rules for wearing, travelling with and caring for velvet without ever looking theatrical.

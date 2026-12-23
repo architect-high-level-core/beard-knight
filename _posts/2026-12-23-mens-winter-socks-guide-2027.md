@@ -12,6 +12,32 @@ image_credit: "Phạm Thành Đạt"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/man-sitting-in-leather-armchair-picking-shoes-13453237/"
+audio: /assets/audio/mens-winter-socks-guide-2027.mp3
+audio_voice: Andrew
+audio_duration: "32:08"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 229, title: "Why Do Over-the-Calf Winter Socks…"}
+  - {t: 473, title: "Cashmere, Merino Wool or Fine Cotton"}
+  - {t: 842, title: "Which Colours, Ribs and Patterns Belong…"}
+  - {t: 1108, title: "Which Heritage Hosiery Makers Are Worth…"}
+  - {t: 1290, title: "How Should You Pair Winter Socks with…"}
+  - {t: 1478, title: "How Do You Wash, Dry and Store Luxury…"}
+  - {t: 1654, title: "Which Premium Winter Socks Are Worth…"}
+  - {t: 1751, title: "FAQ: Men's Winter Socks Guide 2027"}
+audio_de: /assets/audio/mens-winter-socks-guide-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "28:39"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 268, title: "Warum sind Kniestrümpfe im Winter für…"}
+  - {t: 505, title: "Kaschmir, Merinowolle oder feine…"}
+  - {t: 856, title: "Welche Farben, Rippen und Muster…"}
+  - {t: 1025, title: "Welche traditionsreichen…"}
+  - {t: 1192, title: "Wie kombinieren Sie Winterstrümpfe mit…"}
+  - {t: 1313, title: "Wie waschen, trocknen und lagern Sie…"}
+  - {t: 1455, title: "Welche Premium-Winterstrümpfe lohnen…"}
+  - {t: 1539, title: "Häufige Fragen"}
 ---
 
 **A gentleman's winter wardrobe is only as refined as the socks inside his shoes: the right over-the-calf merino, cashmere-blend or heavy Fil d'Écosse cotton sock keeps your feet warm at −5 °C without overheating in a 21 °C office, never slips down your shin, and elevates the transition from tailored trousers to Goodyear-welted leather.** While most men happily spend $800 on Northampton Oxfords and $2,500 on a flannel suit, far too many finish the ensemble with thin, sagging department-store crew socks that expose bare calf the moment they cross their legs.
