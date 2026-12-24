@@ -12,6 +12,33 @@ image_credit: "cottonbro studio"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/a-glass-of-red-wine-beside-a-decanter-6037774/"
+audio: /assets/audio/port-sherry-and-madeira-guide-for-gentlemen-2027.mp3
+audio_voice: Andrew
+audio_duration: "31:43"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 190, title: "What Makes Port, Sherry and Madeira…"}
+  - {t: 391, title: "Which Port Wine Styles Should Every…"}
+  - {t: 625, title: "How Do You Navigate Sherry From…"}
+  - {t: 855, title: "Why Is Madeira Called the Immortal…"}
+  - {t: 1032, title: "What Are the Exact Serving…"}
+  - {t: 1283, title: "How Do You Pair Port, Sherry and…"}
+  - {t: 1473, title: "Which Historic Houses and Bottles…"}
+  - {t: 1609, title: "Which Four Fortified Wine Bottles and…"}
+  - {t: 1722, title: "FAQ: Port, Sherry and Madeira Guide 2027"}
+audio_de: /assets/audio/port-sherry-and-madeira-guide-for-gentlemen-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "23:13"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 214, title: "Was unterscheidet Portwein, Sherry und…"}
+  - {t: 372, title: "Welche Portwein-Stile sollte jeder…"}
+  - {t: 527, title: "Wie finden Sie sich bei Sherry vom…"}
+  - {t: 685, title: "Warum heißt Madeira der unsterbliche…"}
+  - {t: 797, title: "Welche Serviertemperaturen, Gläser und…"}
+  - {t: 934, title: "Wie kombinieren Sie Portwein, Sherry…"}
+  - {t: 1067, title: "Welche historischen Häuser und Flaschen…"}
+  - {t: 1186, title: "Häufige Fragen"}
 ---
 
 Every well-read gentleman eventually learns how to order a dry red wine with dinner and pour a dram of single malt or cognac late at night. Yet between those two familiar pillars sits the most rewarding, misunderstood and astonishingly versatile category in the cellar: the great **fortified wines of Iberia and the Atlantic** — **Port**, **Sherry** and **Madeira**. In 2027, sommeliers, wine merchants and collectors across New York, London and San Francisco are returning to these three historic benchmarks for one compelling reason: bottle for bottle, they deliver more complexity, ageability and culinary range per dollar than almost any other luxury drink on earth.
