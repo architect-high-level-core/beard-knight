@@ -12,6 +12,34 @@ image_credit: "Ryan Klaus"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/a-snow-covered-mountain-with-the-sun-shining-20042221/"
+audio: /assets/audio/winter-sunscreen-for-men-guide-2027.mp3
+audio_voice: Andrew
+audio_duration: "32:43"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 181, title: "Why Does Winter Sun Still Damage Men's…"}
+  - {t: 403, title: "How Much Stronger Is UV Radiation in…"}
+  - {t: 617, title: "What Is the Difference Between UVA and…"}
+  - {t: 872, title: "Which Sunscreen Formulas Work Best for…"}
+  - {t: 1129, title: "How Should You Apply and Reapply Facial…"}
+  - {t: 1366, title: "What About Indoor Commutes, Flights…"}
+  - {t: 1523, title: "How Do You Build a Minimalist 2027…"}
+  - {t: 1660, title: "Product Picks"}
+  - {t: 1773, title: "FAQ: Winter Sun Protection for Men 2027"}
+audio_de: /assets/audio/winter-sunscreen-for-men-guide-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "36:11"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 202, title: "Warum schadet die Wintersonne der…"}
+  - {t: 448, title: "Wie viel stärker ist die UV-Strahlung…"}
+  - {t: 681, title: "Was ist der Unterschied zwischen UVA…"}
+  - {t: 955, title: "Welche Sonnenschutzformeln eignen sich…"}
+  - {t: 1229, title: "Wie tragen Sie Gesichtssonnenschutz im…"}
+  - {t: 1482, title: "Was gilt für Arbeitswege, Flüge und den…"}
+  - {t: 1650, title: "Wie bauen Sie 2027 eine minimalistische…"}
+  - {t: 1814, title: "Produktempfehlungen"}
+  - {t: 1951, title: "Häufige Fragen"}
 ---
 
 **Cold air does not filter ultraviolet radiation, and a clear winter morning at altitude can deliver more cumulative skin damage to an unprotected face than an afternoon at the beach.** This winter sun protection guide for men in 2027 explains why winter UV behaves differently from summer heat, how high-altitude mountain light and fresh snow reflection double your exposure, why UVA rays drive year-round photoageing even through overcast skies and office windows, which luxury facial sunscreens sit invisibly over stubble and full beards, and how to apply and reapply SPF in freezing temperatures without greasy shine or pilling.
