@@ -12,6 +12,34 @@ image_credit: "Andrea Prochilo"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/crystal-glass-cocktail-with-rosemary-and-citrus-34421489/"
+audio: /assets/audio/dry-january-for-gentlemen-2027.mp3
+audio_voice: Andrew
+audio_duration: "39:09"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 191, title: "Why Does Dry January 2027 Matter, and…"}
+  - {t: 429, title: "How Do You Choose Premium Alcohol-Free…"}
+  - {t: 793, title: "Why Are Sparkling Teas and Verjus the…"}
+  - {t: 1031, title: "Which Five Elegant Mocktails Should…"}
+  - {t: 1379, title: "How Do You Order Well at a High-End Bar…"}
+  - {t: 1587, title: "How Do You Keep the Evening Ritual When…"}
+  - {t: 1789, title: "How Should You Host Guests During Dry…"}
+  - {t: 1950, title: "Which Premium Alcohol-Free Bottles Are…"}
+  - {t: 2138, title: "FAQ: Dry January 2027 for Gentlemen"}
+audio_de: /assets/audio/dry-january-for-gentlemen-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "41:47"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 232, title: "Warum der Dry January 2027 zählt und…"}
+  - {t: 520, title: "Wie Sie alkoholfreie…"}
+  - {t: 904, title: "Warum Sparkling Teas und Verjus am…"}
+  - {t: 1174, title: "Welche fünf eleganten Mocktails jeder…"}
+  - {t: 1491, title: "Wie Sie in einer gehobenen Bar souverän…"}
+  - {t: 1719, title: "Wie Sie das Abendritual bewahren, wenn…"}
+  - {t: 1917, title: "Wie Sie im Dry January 2027 mühelos…"}
+  - {t: 2075, title: "Welche alkoholfreien Premium-Flaschen…"}
+  - {t: 2276, title: "Häufige Fragen"}
 ---
 
 **A gentleman does not spend January nursing a sugary fruit punch or apologizing for an empty glass; he treats Dry January 2027 as an exercise in palate discipline, replacing alcohol with bitter botanicals, structured sparkling teas, proper glassware and a deliberate evening ritual.** The difference between a miserable month of sparkling water and a rewarding thirty-one days of clarity comes down to one principle: keep the craft, the temperature, the bitterness and the ceremony, and remove only the ethanol.
