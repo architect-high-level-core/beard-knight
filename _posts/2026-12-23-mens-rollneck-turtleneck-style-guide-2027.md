@@ -12,6 +12,34 @@ image_credit: "Alina Chernii"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/man-in-turtleneck-sweater-and-jacket-in-city-19068091/"
+audio: /assets/audio/mens-rollneck-turtleneck-style-guide-2027.mp3
+audio_voice: Andrew
+audio_duration: "30:48"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 198, title: "Why Does the Rollneck Remain the…"}
+  - {t: 415, title: "Merino, Cashmere or Silk Blend"}
+  - {t: 732, title: "What Does Knitting Gauge Mean, and How…"}
+  - {t: 863, title: "How Do You Wear a Rollneck with a…"}
+  - {t: 1064, title: "Which Colors and Capsule Combinations…"}
+  - {t: 1214, title: "Which Heritage Makers and Luxury Brands…"}
+  - {t: 1399, title: "How Should You Care for Merino…"}
+  - {t: 1556, title: "Which Premium Rollneck Sweaters Are…"}
+  - {t: 1671, title: "FAQ: The Gentleman's Rollneck and…"}
+audio_de: /assets/audio/mens-rollneck-turtleneck-style-guide-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "30:15"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 234, title: "Warum der Rollkragen das präziseste…"}
+  - {t: 457, title: "Merino, Kaschmir oder Seidenmischung"}
+  - {t: 761, title: "Was die Strickfeinheit in Gauge…"}
+  - {t: 891, title: "Wie Sie einen Rollkragen mit Blazer…"}
+  - {t: 1078, title: "Welche Farben und Kombinationen 2027 am…"}
+  - {t: 1190, title: "Welche Traditionshäuser und Luxusmarken…"}
+  - {t: 1380, title: "Wie Sie Merino-, Kaschmir- und…"}
+  - {t: 1525, title: "Welche Premium-Rollkragenpullover sich…"}
+  - {t: 1632, title: "Häufige Fragen"}
 ---
 
 **A well-fitted rollneck sweater does more for a gentleman's winter silhouette than almost any other garment: it frames the jawline, replaces both shirt and tie under a tailored jacket without losing formality, and adds quiet warmth from 10 °C autumn mornings down to freezing January evenings.** Yet the gap between a refined, architectural rollneck—think Steve McQueen, Marcello Mastroianni or a crisp Savile Row winter ensemble—and a sloppy, overheated sweater comes down to three technical choices: the right yarn, the right knitting gauge for the layer over it, and a collar that sits cleanly against the neck without choking or sagging.
