@@ -12,6 +12,30 @@ image_credit: "cottonbro studio"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/romantic-fine-dining-table-set-up-6839642/"
+audio: /assets/audio/valentines-day-guide-for-gentlemen-2027.mp3
+audio_voice: Andrew
+audio_duration: "27:26"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 172, title: "How should a gentleman plan and secure…"}
+  - {t: 556, title: "What makes a truly refined Valentine's…"}
+  - {t: 794, title: "What should a gentleman wear to a…"}
+  - {t: 968, title: "How do you get flowers and the…"}
+  - {t: 1103, title: "What are the unwritten rules of…"}
+  - {t: 1340, title: "How do you host an unforgettable luxury…"}
+  - {t: 1482, title: "Frequently asked questions"}
+audio_de: /assets/audio/valentines-day-guide-for-gentlemen-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "29:51"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 200, title: "Wie plant und sichert ein Gentleman…"}
+  - {t: 627, title: "Was macht im Jahr 2027 ein wirklich…"}
+  - {t: 856, title: "Was sollte ein Gentleman 2027 zum…"}
+  - {t: 1049, title: "Wie gelingen Blumen und die…"}
+  - {t: 1204, title: "Welche ungeschriebenen Regeln gelten…"}
+  - {t: 1437, title: "Wie richten Sie stattdessen ein…"}
+  - {t: 1588, title: "Häufige Fragen"}
 ---
 
 **A memorable Valentine's Day in 2027 is built on quiet foresight rather than last-minute spectacle: a table booked weeks in advance, one personal gift chosen with genuine attention, a handwritten note on heavy card stock and an evening where your partner never once sees you checking your phone.** Because February 14, 2027 falls on a Sunday, the entire weekend—Friday February 12 through Sunday evening—compresses into the single busiest fine-dining stretch of the winter calendar across major American cities. Gentlemen who treat the date as an exercise in calm preparation glide through the evening effortlessly; those who wait until February 10 end up fighting for a 21:45 bar stool and a rushed prix-fixe menu.
