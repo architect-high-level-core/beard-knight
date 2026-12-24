@@ -12,6 +12,34 @@ image_credit: "Tima Miroshnichenko"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/man-in-brown-suit-jacket-6764932/"
+audio: /assets/audio/tweed-corduroy-and-herringbone-guide-2027.mp3
+audio_voice: Andrew
+audio_duration: "35:12"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 172, title: "What Distinguishes Tweed, Corduroy and…"}
+  - {t: 418, title: "Which Tweed Types and Weights Belong in…"}
+  - {t: 731, title: "How Do Corduroy Wales, Weights and Cuts…"}
+  - {t: 977, title: "Which Heritage Mills Should Every…"}
+  - {t: 1253, title: "How Do You Style Tweed, Corduroy and…"}
+  - {t: 1481, title: "How Do You Commission or Buy Tailored…"}
+  - {t: 1643, title: "How Should You Care for Tweed and…"}
+  - {t: 1803, title: "Which Luxury Tweed, Herringbone and…"}
+  - {t: 1928, title: "FAQ: Tweed, Corduroy and Herringbone…"}
+audio_de: /assets/audio/tweed-corduroy-and-herringbone-guide-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "30:22"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 191, title: "Was unterscheidet Tweed, Cord und…"}
+  - {t: 464, title: "Welche Tweed-Arten und Stoffgewichte…"}
+  - {t: 764, title: "Wie prägen Rippenzahl, Gewicht und…"}
+  - {t: 975, title: "Welche Traditionswebereien sollte jeder…"}
+  - {t: 1138, title: "Wie kombinieren Sie Tweed, Cord und…"}
+  - {t: 1296, title: "Worauf sollten Sie beim Kauf oder bei…"}
+  - {t: 1428, title: "Wie pflegen Sie Tweed und Cord, damit…"}
+  - {t: 1546, title: "Welche hochwertigen Tweed-, Fischgrät…"}
+  - {t: 1635, title: "Häufige Fragen"}
 ---
 
 When temperatures drop below 10 °C, smooth worsted wool begins to feel strangely flat. The cold months reward depth, nap and three-dimensional weave — cloths that catch low winter light, break the wind without relying on synthetic membranes and grow more comfortable with every season you own them. In 2027, three heritage fabrics sit at the centre of that winter wardrobe: tweed, corduroy and herringbone. Together, they form the backbone of modern country tailoring and smart-casual city dressing for men who value substance over seasonal novelty.
