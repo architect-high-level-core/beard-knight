@@ -12,6 +12,30 @@ image_credit: "David Hernandez"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/minimalist-white-sneaker-on-sunlit-wooden-floor-28939071/"
+audio: /assets/audio/luxury-mens-sneakers-guide-2027.mp3
+audio_voice: Andrew
+audio_duration: "32:47"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 176, title: "What actually makes a men's sneaker…"}
+  - {t: 459, title: "Which luxury sneaker brands are worth…"}
+  - {t: 804, title: "White calfskin, suede or off-white"}
+  - {t: 1018, title: "How do you style luxury sneakers for…"}
+  - {t: 1263, title: "What are the best luxury men's sneakers…"}
+  - {t: 1492, title: "How should you clean, condition and…"}
+  - {t: 1770, title: "Frequently asked questions"}
+audio_de: /assets/audio/luxury-mens-sneakers-guide-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "34:01"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 224, title: "Was macht einen Herren-Sneaker im Jahr…"}
+  - {t: 543, title: "Welche Luxus-Sneaker-Marken lohnen sich…"}
+  - {t: 925, title: "Weißes Kalbsleder, Wildleder oder…"}
+  - {t: 1155, title: "Wie kombinieren Sie Luxus-Sneaker…"}
+  - {t: 1405, title: "Welche Luxus-Sneaker für Herren sind…"}
+  - {t: 1581, title: "Wie reinigen, pflegen und lagern Sie…"}
+  - {t: 1831, title: "Häufige Fragen"}
 ---
 
 **A luxury men's sneaker earns its place in a gentleman's wardrobe when it borrows the leather, last-making and restraint of a bespoke shoemaker rather than the logos and gimmicks of a hype drop.** In 2027, the divide in men's footwear is sharper than ever: on one side sit bulky, heavily branded designer trainers that age poorly within a single season; on the other sit low-profile white calfskin court shoes, unlined suede slip-ons and Northampton-made derby sneakers built from full-grain hides, natural leather linings and stitched rubber cup soles that mold to the foot and look better at year three than on day one.
