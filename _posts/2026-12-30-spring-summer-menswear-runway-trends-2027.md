@@ -12,6 +12,30 @@ image_credit: "Alexander Mass"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/navy-blue-suit-jacket-in-rustic-outdoor-setting-34319006/"
+audio: /assets/audio/spring-summer-menswear-runway-trends-2027.mp3
+audio_voice: Andrew
+audio_duration: "21:13"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 91, title: "Are Slimmer Suits Returning for…"}
+  - {t: 295, title: "Why Are Three-Button Jackets Back for…"}
+  - {t: 483, title: "Which Colors Will Shape Men's Spring…"}
+  - {t: 650, title: "Why Is the Refined Field Jacket a Key…"}
+  - {t: 857, title: "How Can You Build a Classic…"}
+  - {t: 1043, title: "Which Premium Pieces Reflect the 2027…"}
+  - {t: 1179, title: "FAQ: Spring/Summer 2027 Menswear"}
+audio_de: /assets/audio/spring-summer-menswear-runway-trends-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "26:32"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 107, title: "Kommen im Frühjahr und Sommer 2027…"}
+  - {t: 377, title: "Warum kommen 2027 Dreiknopfsakkos…"}
+  - {t: 611, title: "Welche Farben prägen die Herrenmode im…"}
+  - {t: 820, title: "Warum ist das elegante Fieldjacket ein…"}
+  - {t: 1081, title: "Wie stellen Sie eine klassische…"}
+  - {t: 1288, title: "Welche hochwertigen Stücke greifen die…"}
+  - {t: 1470, title: "Häufige Fragen"}
 ---
 
 The spring/summer 2027 menswear collections, shown in June 2026, suggested a quieter kind of precision after several seasons of oversized clothing. Jackets and trousers moved closer to the body, the three-button jacket reappeared, color became more generous, and the field jacket was recut in fine linen and leather. These are predictions for the coming season; the most extreme runway ideas rarely arrive unchanged in a gentleman's wardrobe.
