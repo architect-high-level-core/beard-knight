@@ -12,6 +12,30 @@ image_credit: "i_G_a_r_e_k"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/sunlight-piercing-through-woods-5373625/"
+audio: /assets/audio/longevity-for-men-prevention-and-evidence-2027.mp3
+audio_voice: Andrew
+audio_duration: "23:17"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 107, title: "Which Preventive Screenings Matter for…"}
+  - {t: 273, title: "How Can Men Protect Heart Health in…"}
+  - {t: 494, title: "What Does the Evidence Say About Brain…"}
+  - {t: 709, title: "Are Biological Age Tests Worth Taking…"}
+  - {t: 883, title: "Which Longevity Trends Are Supported by…"}
+  - {t: 1114, title: "Which Premium Fitness and Sleep…"}
+  - {t: 1295, title: "FAQ: Longevity for Men in 2027"}
+audio_de: /assets/audio/longevity-for-men-prevention-and-evidence-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "27:57"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 112, title: "Welche Vorsorgeuntersuchungen sind 2027…"}
+  - {t: 328, title: "Wie können Männer 2027 ihre…"}
+  - {t: 613, title: "Was sagt die Wissenschaft 2027 über…"}
+  - {t: 864, title: "Lohnen sich Tests zum biologischen…"}
+  - {t: 1086, title: "Welche Langlebigkeitstrends sind 2027…"}
+  - {t: 1299, title: "Welche hochwertigen Fitness- und…"}
+  - {t: 1539, title: "Häufige Fragen"}
 ---
 
 The modern wellness industry sells longevity in many forms: laboratory kits, full-body scans, elaborate supplement routines and watches that assign a score to every night. Heading into 2027, forecasts from wellness businesses point toward still more measurement, particularly of the brain and of individual organs. The guidance published by major medical bodies is considerably steadier. It emphasizes established screening, cardiovascular risk factors, physical activity, sleep and social connection.
