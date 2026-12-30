@@ -12,6 +12,30 @@ image_credit: "Raphael Ragucci"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/interior-of-a-barber-shop-with-vintage-leather-chairs-and-checkered-floor-17665771/"
+audio: /assets/audio/beard-trends-natural-softer-contours-2027.mp3
+audio_voice: Andrew
+audio_duration: "20:18"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 98, title: "What Are the Predicted Beard Trends for…"}
+  - {t: 249, title: "How Should a Short Boxed Beard Look in…"}
+  - {t: 411, title: "Which Medium and Full Beard Styles Will…"}
+  - {t: 600, title: "How Do You Get Softer Beard Contours at…"}
+  - {t: 774, title: "Which Premium Grooming Products Suit a…"}
+  - {t: 903, title: "How Can You Maintain a Natural Beard…"}
+  - {t: 1118, title: "FAQ: Beard Trends 2027"}
+audio_de: /assets/audio/beard-trends-natural-softer-contours-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "24:45"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 108, title: "Welche Barttrends werden für 2027…"}
+  - {t: 299, title: "Wie sollte der kurze kastenförmige Bart…"}
+  - {t: 498, title: "Welche mittellangen Bärte und Vollbärte…"}
+  - {t: 719, title: "Wie bekommen Sie beim Barbier weichere…"}
+  - {t: 955, title: "Welche hochwertigen Pflegeprodukte…"}
+  - {t: 1128, title: "Wie pflegen Sie einen natürlichen Bart…"}
+  - {t: 1364, title: "Häufige Fragen"}
 ---
 
 The most persuasive beard of 2027 may be the one that looks least engineered. Early forecasts point toward more natural facial hair: cheek lines that follow the way hair grows, sideburns that blend into the jaw, and lengths that preserve texture instead of compressing every beard into the same sharp outline. The change leaves room for a tidy short boxed beard as well as a generous full one.
