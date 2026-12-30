@@ -12,6 +12,30 @@ image_credit: "Kally Dru"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/scenic-coastal-golf-course-overlooking-ocean-32335407/"
+audio: /assets/audio/gentlemans-sporting-calendar-2027.mp3
+audio_voice: Andrew
+audio_duration: "21:31"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 120, title: "Which Prestige Sporting Events Should…"}
+  - {t: 275, title: "When Is the America's Cup 2027 in…"}
+  - {t: 442, title: "What Should You Know About the U.S"}
+  - {t: 628, title: "How Should You Prepare for The Open…"}
+  - {t: 867, title: "Which Formula 1 Grand Prix and Rugby…"}
+  - {t: 1076, title: "Which Luxury Pieces Are Worth Packing…"}
+  - {t: 1181, title: "FAQ: Gentleman's Sporting Calendar 2027"}
+audio_de: /assets/audio/gentlemans-sporting-calendar-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "26:46"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 149, title: "Welche großen Sportereignisse sollten…"}
+  - {t: 329, title: "Wann findet der America's Cup 2027 in…"}
+  - {t: 542, title: "Was sollten Sie über die U.S"}
+  - {t: 772, title: "Wie bereiten Sie sich auf The Open 2027…"}
+  - {t: 1063, title: "Welche Großen Preise und welches…"}
+  - {t: 1333, title: "Welche Luxusstücke lohnen sich im…"}
+  - {t: 1461, title: "Häufige Fragen"}
 ---
 
 Some years offer a single sporting occasion worth building a journey around. The year 2027 offers several, and a few of them carry a century of history. The America's Cup comes to Naples, The Open returns to the Old Course at St Andrews, and Europe and the United States meet in Ireland to mark one hundred years of the Ryder Cup. Add the U.S. Open at Pebble Beach, Wimbledon, the Monaco Grand Prix and the Rugby World Cup in Australia, and the gentleman's sporting calendar 2027 becomes a map of the finest places to dress well and watch great competition.
