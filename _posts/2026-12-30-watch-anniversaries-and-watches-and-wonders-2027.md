@@ -12,6 +12,30 @@ image_credit: "Hoàng Anh Nguyễn"
 image_license: "Pexels License"
 image_license_url: "https://www.pexels.com/license/"
 image_source_url: "https://www.pexels.com/photo/close-up-of-intricate-mechanical-watch-gears-34182730/"
+audio: /assets/audio/watch-anniversaries-and-watches-and-wonders-2027.mp3
+audio_voice: Andrew
+audio_duration: "24:40"
+audio_chapters:
+  - {t: 0, title: "Intro"}
+  - {t: 120, title: "Which Luxury Watch Anniversaries Will…"}
+  - {t: 301, title: "Why Does Omega's 1957 Trilogy Matter 70…"}
+  - {t: 461, title: "Which Dive, Aviation, Sports and Dress…"}
+  - {t: 909, title: "When Is Watches and Wonders Geneva…"}
+  - {t: 1098, title: "Which Watches Should a Gentleman…"}
+  - {t: 1278, title: "How Should You Wear These Anniversary…"}
+  - {t: 1376, title: "FAQ: Watch Anniversaries and Watches…"}
+audio_de: /assets/audio/watch-anniversaries-and-watches-and-wonders-2027-de.mp3
+audio_de_voice: Conrad
+audio_de_duration: "28:04"
+audio_de_chapters:
+  - {t: 0, title: "Einleitung"}
+  - {t: 105, title: "Welche Luxusuhren-Jubiläen prägen das…"}
+  - {t: 296, title: "Warum ist die Omega-Trilogie von 1957…"}
+  - {t: 512, title: "Welche Jubiläen feiern 2027 Taucher…"}
+  - {t: 953, title: "Wann findet die Watches and Wonders…"}
+  - {t: 1196, title: "Welche Uhren sollte ein Gentleman 2027…"}
+  - {t: 1405, title: "Wie trägt man diese Jubiläumsuhren 2027?"}
+  - {t: 1554, title: "Häufige Fragen"}
 ---
 
 Some years in watchmaking are remembered for a single debut. On paper, 2027 looks different: an unusually crowded calendar of birthdays shared by some of the most admired watches ever made. Three Omega instruments turn 70 together, Rolex's deepest professional diver reaches 60, Vacheron Constantin's 222 turns 50, and Cartier's Tank marks 110 years since Louis Cartier drew it. In April, the industry gathers in Geneva for Watches and Wonders.
